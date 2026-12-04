@@ -1,9 +1,9 @@
 {
- "path": "ch-sg",
+ "path": "switzerland/st-gallen",
  "code": "CH-SG",
  "name": "St. Gallen",
  "level": "canton",
- "parent": "ch",
+ "parent": "switzerland",
  "repo": "https://github.com/lexifina/switzerland-st-gallen-law",
  "build": "built: 731 acts, 1479 versions; histories for 344 acts and current-only text for 387 additional acts; graphical supplements outstanding",
  "language": "de",

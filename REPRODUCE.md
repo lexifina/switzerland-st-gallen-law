@@ -1,6 +1,6 @@
 # How this repository was made (St. Gallen)
 
-This file is written by the build on 2026-11-05, the day the source data was retrieved.
+This file is written by the build on 2026-12-04, the day the source data was retrieved.
 
 ## Sources
 
@@ -105,7 +105,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `734-22-rhesig` | Gesetz über die Verfahren zur Verbesserung des Hochwasserschutzes am Rhein von der Illmündung bis zum Bodensee | 1 | 2025-09-01 to 2025-09-01 |
 | `734-31` | Linthgesetz | 1 | 2009-05-17 to 2009-05-17 |
 | `735-1-entg` | Enteignungsgesetz | 1 | 2007-01-23 to 2007-01-23 |
-| `737-1-gwe` | Gesetz über Wohnbau- und Eigentumsförderung | 1 | 2005-01-25 to 2005-01-25 |
+| `737-1-gwe` | Gesetz über Wohnbau- und Eigentumsförderung | 2 | 2005-01-25 to 2026-12-01 |
 | `737-7` | Einführungsgesetz zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten | 1 | 2007-09-23 to 2007-09-23 |
 | `741-1-eng` | Energiegesetz | 4 | 2012-11-01 to 2021-07-01 |
 | `741-2` | Einführungsgesetz zur eidgenössischen Stromversorgungsgesetzgebung | 1 | 2011-01-01 to 2011-01-01 |
@@ -747,19 +747,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `963-73` | Prüfungs- und Bewilligungsreglement für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten | 1 | 2026-07-01 to 2026-07-01 |
 | `963-75` | Honorarordnung | 1 | 2019-01-01 to 2019-01-01 |
 
-The build made 1346 commits:
+The build made 1347 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 731 | first version of an act |
-| 614 | one law on its in-force day |
+| 467 | baseline texts where the record starts |
+| 879 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 1 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 12 commits on the branch `zukunft`: laws not yet in force on 2026-11-05.
+- 12 commits on the branch `zukunft`: laws not yet in force on 2026-12-04.
 - 33 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 979 laws in the record.
-- 2295 tags.
+- 980 laws in the record.
+- 2298 tags.
 
 ## Dates
 
@@ -771,15 +773,15 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `7b9866eb9b6ae526cb43e7d11629b66d3a602569edcb65164f75993776ccde06` (13099245 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `ec8404ed953e814dcb76a14e3ed5ce8348190efcbd616211c893803a25be943f` (13112121 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-1479 versions of 731 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
-A second build from the same corpus into an empty folder gave identical hashes for all 1334 history commits and 2293 tags (history tip `1d2b025fda281174bc55e91a6af37d1beab86ed9`).
+No second build of this corpus has been compared yet.
 
 ## Decisions made by hand
 
@@ -797,7 +799,7 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
