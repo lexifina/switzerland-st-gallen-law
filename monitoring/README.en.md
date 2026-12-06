@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for St Gallen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 06:07 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 139 addresses read; 0 added, 0 changed, 0 removed; no change; 7 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-06 06:17 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 139 addresses read; 0 added, 0 changed, 0 removed; no change; 7 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [St Gallen: systematic collection (www.gesetzessammlung.sg.ch)](https://www.gesetzessammlung.sg.ch/) | `<act>/` | daily | 2026-12-05 06:07 UTC | no change | watched |
+| [St Gallen: systematic collection (www.gesetzessammlung.sg.ch)](https://www.gesetzessammlung.sg.ch/) | `<act>/` | daily | 2026-12-06 06:17 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:14](checks/2026-12.md#ch-lexwork-st-gallen-20261206t061449z) | lexwork-st-gallen | 139 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:04](checks/2026-12.md#ch-lexwork-st-gallen-20261205t060454z) | lexwork-st-gallen | 139 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
 | [2026-12-04 06:08](checks/2026-12.md#ch-lexwork-st-gallen-20261204t060839z) | lexwork-st-gallen | 250 | 0 | 1 | 0 | 6 (0) | changes found `verify-differ` | [2](https://github.com/lexifina/switzerland-st-gallen-law/compare/eeabfb36a026...b7b45e0a69ea) |
 | [2026-12-03 06:06](checks/2026-12.md#ch-lexwork-st-gallen-20261203t060649z) | lexwork-st-gallen | 143 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |

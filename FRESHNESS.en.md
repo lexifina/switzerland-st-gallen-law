@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### St Gallen: systematic collection (www.gesetzessammlung.sg.ch) · `switzerland/st-gallen/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 06:07 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-06 06:17 UTC**.
 - Acts held here: 731; current at the source: 731; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 131 of the 731 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 7 (in force later: 7); with no reason: 0.
