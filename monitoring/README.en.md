@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for St Gallen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:07 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:07 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t150717z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t140707z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t130706z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t120718z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t110713z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:36](checks/2026-12.md#ch-lexwork-st-gallen-20261214t103647z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:07](checks/2026-12.md#ch-lexwork-st-gallen-20261214t090708z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:06](checks/2026-12.md#ch-lexwork-st-gallen-20261214t080655z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:26](checks/2026-12.md#ch-lexwork-st-gallen-20261214t052607z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:07](checks/2026-12.md#ch-lexwork-st-gallen-20261213t150703z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:06](checks/2026-12.md#ch-lexwork-st-gallen-20261213t140659z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:07](checks/2026-12.md#ch-lexwork-st-gallen-20261213t130706z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
