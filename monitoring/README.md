@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für St Gallen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, St Gallen: Systematische Sammlung (www.gesetzessammlung.sg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, St Gallen: Systematische Sammlung (www.gesetzessammlung.sg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-st-gallen-20261226t212509z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-st-gallen-20261223t080951z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-st-gallen-20261223t052026z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-st-gallen-20261222t150732z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-st-gallen-20261222t141006z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-st-gallen-20261222t130946z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -125,9 +128,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:06](checks/2026-11.md#ch-lexwork-st-gallen-20261128t070647z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:37](checks/2026-11.md#ch-lexwork-st-gallen-20261128t063729z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 06:45](checks/2026-11.md#ch-lexwork-st-gallen-20261127t064506z) | lexwork-st-gallen | 234 | 0 | 1 | 0 | 4 (0) | Änderungen gefunden `verify-differ` | — |
-| [2026-11-26 06:43](checks/2026-11.md#ch-lexwork-st-gallen-20261126t064345z) | lexwork-st-gallen | 411 | 0 | 0 | 0 | 5 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-25 07:51](checks/2026-11.md#ch-lexwork-st-gallen-20261125t075152z) | lexwork-st-gallen | 275 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-24 12:23](checks/2026-11.md#ch-lexwork-st-gallen-20261124t122352z) | lexwork-st-gallen | 405 | 0 | 3 | 0 | 4 (0) | Änderungen gefunden `verify-differ` | — |
 
 ## Selbst prüfen
 
