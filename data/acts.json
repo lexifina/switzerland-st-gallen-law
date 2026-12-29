@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "111-1-kv",
-   "path": "111-1-kv",
+   "path": "1/111-1-kv",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons St.Gallen",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "117-1-adg",
-   "path": "117-1-adg",
+   "path": "1/117-1-adg",
    "id": "nGS 39–1",
    "eli": null,
    "title": "Gesetz über die Amtsdauer",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "121-1-brg",
-   "path": "121-1-brg",
+   "path": "1/121-1-brg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das St.Galler Bürgerrecht",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "125-1-rig",
-   "path": "125-1-rig",
+   "path": "1/125-1-rig",
    "id": null,
    "eli": null,
    "title": "Gesetz über Referendum und Initiative",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "125-3-wag",
-   "path": "125-3-wag",
+   "path": "1/125-3-wag",
    "id": null,
    "eli": null,
    "title": "Gesetz über Wahlen und Abstimmungen",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "140-1-stvg",
-   "path": "140-1-stvg",
+   "path": "1/140-1-stvg",
    "id": "nGS 29–68",
    "eli": null,
    "title": "Staatsverwaltungsgesetz",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "140-2-oeffg",
-   "path": "140-2-oeffg",
+   "path": "1/140-2-oeffg",
    "id": "nGS 2015-003",
    "eli": null,
    "title": "Öffentlichkeitsgesetz",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "140-3-pubg",
-   "path": "140-3-pubg",
+   "path": "1/140-3-pubg",
    "id": "nGS 2019-028",
    "eli": null,
    "title": "Publikationsgesetz",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "142-1-dsg",
-   "path": "142-1-dsg",
+   "path": "1/142-1-dsg",
    "id": "nGS 44–37",
    "eli": null,
    "title": "Datenschutzgesetz",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "142-3-e-govg",
-   "path": "142-3-e-govg",
+   "path": "1/142-3-e-govg",
    "id": "nGS 2019-003",
    "eli": null,
    "title": "Gesetz über E-Government",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "143-1-persg",
-   "path": "143-1-persg",
+   "path": "1/143-1-persg",
    "id": "nGS 47–31",
    "eli": null,
    "title": "Personalgesetz",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "146-1",
-   "path": "146-1",
+   "path": "1/146-1",
    "id": "nGS 47–82",
    "eli": null,
    "title": "Statistikgesetz",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "147-1-gaa",
-   "path": "147-1-gaa",
+   "path": "1/147-1-gaa",
    "id": "nGS 46–68",
    "eli": null,
    "title": "Gesetz über Aktenführung und Archivierung",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "151-2-gg",
-   "path": "151-2-gg",
+   "path": "1/151-2-gg",
    "id": null,
    "eli": null,
    "title": "Gemeindegesetz",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "151-3-gvg",
-   "path": "151-3-gvg",
+   "path": "1/151-3-gvg",
    "id": null,
    "eli": null,
    "title": "Gemeindevereinigungsgesetz",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "153-1-ggu",
-   "path": "153-1-ggu",
+   "path": "1/153-1-ggu",
    "id": null,
    "eli": null,
    "title": "Gesetz über gemeinschaftliche Unternehmen",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "161-1-vg",
-   "path": "161-1-vg",
+   "path": "1/161-1-vg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden und öffentlichen Angestellten (Verantwortlichkeitsgesetz)",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "161-3-dg",
-   "path": "161-3-dg",
+   "path": "1/161-3-dg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die disziplinarische Verantwortlichkeit der Behördemitglieder, Beamten und öffentlichen Angestellten (Disziplinargesetz)",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "171-0-rgg",
-   "path": "171-0-rgg",
+   "path": "1/171-0-rgg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlich-rechtlich anerkannten Religionsgemeinschaften",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "211-5-stipg",
-   "path": "211-5-stipg",
+   "path": "2/211-5-stipg",
    "id": "nGS 5, 533",
    "eli": null,
    "title": "Gesetz über die staatlichen Stipendien und Studiendarlehen (Stipendiengesetz)",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "213-1-vsg",
-   "path": "213-1-vsg",
+   "path": "2/213-1-vsg",
    "id": null,
    "eli": null,
    "title": "Volksschulgesetz",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "213-51-llg",
-   "path": "213-51-llg",
+   "path": "2/213-51-llg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Lohn der Volksschul-Lehrpersonen",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "215-1-msg",
-   "path": "215-1-msg",
+   "path": "2/215-1-msg",
    "id": "nGS 16-17",
    "eli": null,
    "title": "Mittelschulgesetz",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "216-0-gphsg",
-   "path": "216-0-gphsg",
+   "path": "2/216-0-gphsg",
    "id": "nGS 41–39",
    "eli": null,
    "title": "Gesetz über die Pädagogische Hochschule St.Gallen",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "217-1-ug",
-   "path": "217-1-ug",
+   "path": "2/217-1-ug",
    "id": "nGS 2023-063",
    "eli": null,
    "title": "Universitätsgesetz",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "219-1-ght",
-   "path": "219-1-ght",
+   "path": "2/219-1-ght",
    "id": "nGS 2023-064",
    "eli": null,
    "title": "Gesetz über die privaten Hochschulen und den Titelschutz",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "221-1-kibg",
-   "path": "221-1-kibg",
+   "path": "2/221-1-kibg",
    "id": "nGS 2020-108",
    "eli": null,
    "title": "Gesetz über Beiträge für familien- und schulergänzende Kinderbetreuung",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "231-1-eg-bb",
-   "path": "231-1-eg-bb",
+   "path": "2/231-1-eg-bb",
    "id": "nGS 42-115",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "251-1",
-   "path": "251-1",
+   "path": "2/251-1",
    "id": "nGS 9, 864",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Förderung von Turnen und Sport",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "273-1",
-   "path": "273-1",
+   "path": "2/273-1",
    "id": "nGS 44–106",
    "eli": null,
    "title": "Gesetz über Beiträge an die Genossenschaft Konzert und Theater St.Gallen",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "275-1-kfg",
-   "path": "275-1-kfg",
+   "path": "2/275-1-kfg",
    "id": "nGS 31–58",
    "eli": null,
    "title": "Kulturförderungsgesetz",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "276-1",
-   "path": "276-1",
+   "path": "2/276-1",
    "id": "nGS 2014-010",
    "eli": null,
    "title": "Bibliotheksgesetz",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "277-1-keg",
-   "path": "277-1-keg",
+   "path": "2/277-1-keg",
    "id": "nGS 2017-059",
    "eli": null,
    "title": "Kulturerbegesetz",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "311-1-gesg",
-   "path": "311-1-gesg",
+   "path": "3/311-1-gesg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "311-2-sug",
-   "path": "311-2-sug",
+   "path": "3/311-2-sug",
    "id": null,
    "eli": null,
    "title": "Suchtgesetz",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "312-2-eg-bfap",
-   "path": "312-2-eg-bfap",
+   "path": "3/312-2-eg-bfap",
    "id": "nGS 2024-050",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "315-1-eg-lmg",
-   "path": "315-1-eg-lmg",
+   "path": "3/315-1-eg-lmg",
    "id": "nGS 31–79",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Lebensmittelgesetzgebung",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "320-1-spfg",
-   "path": "320-1-spfg",
+   "path": "3/320-1-spfg",
    "id": "nGS 47–44",
    "eli": null,
    "title": "Gesetz über die Spitalplanung und -finanzierung",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "320-2-gsv",
-   "path": "320-2-gsv",
+   "path": "3/320-2-gsv",
    "id": "nGS 37–84",
    "eli": null,
    "title": "Gesetz über den Spitalverbund",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "320-5-gpv",
-   "path": "320-5-gpv",
+   "path": "3/320-5-gpv",
    "id": "nGS 46–108",
    "eli": null,
    "title": "Gesetz über den Psychiatrieverbund",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "320-22-gzl",
-   "path": "320-22-gzl",
+   "path": "3/320-22-gzl",
    "id": "nGS 45–88",
    "eli": null,
    "title": "Gesetz über das Zentrum für Labormedizin",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "331-2-pfg",
-   "path": "331-2-pfg",
+   "path": "3/331-2-pfg",
    "id": "nGS 46–71",
    "eli": null,
    "title": "Gesetz über die Pflegefinanzierung",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "331-11-eg-kvg",
-   "path": "331-11-eg-kvg",
+   "path": "3/331-11-eg-kvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "350-1-eg-ahv",
-   "path": "350-1-eg-ahv",
+   "path": "3/350-1-eg-ahv",
    "id": "nGS 29–84",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "351-5-elg",
-   "path": "351-5-elg",
+   "path": "3/351-5-elg",
    "id": "nGS 34–30",
    "eli": null,
    "title": "Ergänzungsleistungsgesetz",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "361-0-alvg",
-   "path": "361-0-alvg",
+   "path": "3/361-0-alvg",
    "id": "nGS 28–47",
    "eli": null,
    "title": "Gesetz über Arbeitslosenversicherung und Arbeitsvermittlung",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "371-1",
-   "path": "371-1",
+   "path": "3/371-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "372-1-geb",
-   "path": "372-1-geb",
+   "path": "3/372-1-geb",
    "id": "nGS 34–108",
    "eli": null,
    "title": "Gesetz über Elternschaftsbeiträge",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "381-1-shg",
-   "path": "381-1-shg",
+   "path": "3/381-1-shg",
    "id": null,
    "eli": null,
    "title": "Sozialhilfegesetz",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "381-4-behg",
-   "path": "381-4-behg",
+   "path": "3/381-4-behg",
    "id": "nGS 47-139",
    "eli": null,
    "title": "Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "383-1",
-   "path": "383-1",
+   "path": "3/383-1",
    "id": "nGS 11–136",
    "eli": null,
    "title": "Gesetz über die Aufhebung der Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "411-1",
-   "path": "411-1",
+   "path": "4/411-1",
    "id": "nGS 18–54",
    "eli": null,
    "title": "Gesetz über das Militärwesen",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "413-1",
-   "path": "413-1",
+   "path": "4/413-1",
    "id": "nGS 40–13",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "421-1-bevsg",
-   "path": "421-1-bevsg",
+   "path": "4/421-1-bevsg",
    "id": "nGS 39–117",
    "eli": null,
    "title": "Bevölkerungsschutzgesetz",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "431-1",
-   "path": "431-1",
+   "path": "4/431-1",
    "id": "nGS 46–17",
    "eli": null,
    "title": "Gesetz über den Vollzug der wirtschaftlichen Landesversorgung",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "451-1-pg",
-   "path": "451-1-pg",
+   "path": "4/451-1-pg",
    "id": "nGS 37–61",
    "eli": null,
    "title": "Polizeigesetz",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "453-1-nag",
-   "path": "453-1-nag",
+   "path": "4/453-1-nag",
    "id": "nGS 48–63",
    "eli": null,
    "title": "Gesetz über Niederlassung und Aufenthalt",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "455-1-eg-bgs",
-   "path": "455-1-eg-bgs",
+   "path": "4/455-1-eg-bgs",
    "id": "nGS 31–12",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über Geldspiele",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "456-1-hug",
-   "path": "456-1-hug",
+   "path": "4/456-1-hug",
    "id": "nGS 20–100",
    "eli": null,
    "title": "Hundegesetz",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "458-1",
-   "path": "458-1",
+   "path": "4/458-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Friedhöfe und die Bestattungen",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "511-1",
-   "path": "511-1",
+   "path": "5/511-1",
    "id": "nGS 10–120",
    "eli": null,
    "title": "Einführungsgesetz zum eidgenössischen Arbeitsgesetz",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "515-1",
-   "path": "515-1",
+   "path": "5/515-1",
    "id": "nGS GS 13, 321",
    "eli": null,
    "title": "Gesetz betreffend das kantonale Einigungsamt",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "552-1-rlg",
-   "path": "552-1-rlg",
+   "path": "5/552-1-rlg",
    "id": "nGS 39–88",
    "eli": null,
    "title": "Gesetz über Ruhetag und Ladenöffnung",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "552-5",
-   "path": "552-5",
+   "path": "5/552-5",
    "id": "nGS 36–14",
    "eli": null,
    "title": "Gesetz über den Abbau technischer Handelshemmnisse",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "553-1-gwg",
-   "path": "553-1-gwg",
+   "path": "5/553-1-gwg",
    "id": "nGS 37–63",
    "eli": null,
    "title": "Gastwirtschaftsgesetz",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "554-1",
-   "path": "554-1",
+   "path": "5/554-1",
    "id": "nGS 43–71",
    "eli": null,
    "title": "Kinogesetz",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "555-1",
-   "path": "555-1",
+   "path": "5/555-1",
    "id": "nGS GS 11, 105; bGS 2, 600",
    "eli": null,
    "title": "Gesetz über das Pfandleihgewerbe",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "571-1",
-   "path": "571-1",
+   "path": "5/571-1",
    "id": "nGS 2020-036",
    "eli": null,
    "title": "Gesetz über die Gewährung von ergänzenden Krediten und Solidarbürgschaften infolge des Coronavirus",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "571-3",
-   "path": "571-3",
+   "path": "5/571-3",
    "id": "nGS 2021-011",
    "eli": null,
    "title": "Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "573-0",
-   "path": "573-0",
+   "path": "5/573-0",
    "id": "nGS 41–77",
    "eli": null,
    "title": "Standortförderungsgesetz",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "575-1",
-   "path": "575-1",
+   "path": "5/575-1",
    "id": "nGS 31–15",
    "eli": null,
    "title": "Tourismusgesetz",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "610-1-lag",
-   "path": "610-1-lag",
+   "path": "6/610-1-lag",
    "id": "nGS 37–91",
    "eli": null,
    "title": "Landwirtschaftsgesetz",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "633-1-melg",
-   "path": "633-1-melg",
+   "path": "6/633-1-melg",
    "id": "nGS 34–10",
    "eli": null,
    "title": "Meliorationsgesetz",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "633-3",
-   "path": "633-3",
+   "path": "6/633-3",
    "id": "nGS 20–102",
    "eli": null,
    "title": "Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "643-1-vetg",
-   "path": "643-1-vetg",
+   "path": "6/643-1-vetg",
    "id": "nGS 7, 857",
    "eli": null,
    "title": "Veterinärgesetz",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "651-1",
-   "path": "651-1",
+   "path": "6/651-1",
    "id": "nGS 35–9",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Waldgesetzgebung",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "671-7-gaol",
-   "path": "671-7-gaol",
+   "path": "6/671-7-gaol",
    "id": "nGS 26–141",
    "eli": null,
    "title": "Gesetz über die Abgeltung ökologischer Leistungen",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "672-1-eg-usg",
-   "path": "672-1-eg-usg",
+   "path": "6/672-1-eg-usg",
    "id": "nGS 47–21",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "672-5",
-   "path": "672-5",
+   "path": "6/672-5",
    "id": "nGS 43–27",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Chemikaliengesetzgebung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "710-5-gov",
-   "path": "710-5-gov",
+   "path": "7/710-5-gov",
    "id": "nGS 40–76",
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "711-70-svag",
-   "path": "711-70-svag",
+   "path": "7/711-70-svag",
    "id": "nGS 13-89",
    "eli": null,
    "title": "Gesetz über die Strassenverkehrsabgaben",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "714-1",
-   "path": "714-1",
+   "path": "7/714-1",
    "id": "nGS 3, 417",
    "eli": null,
    "title": "Gesetz über die Schiffahrt auf den öffentlichen Gewässern",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "714-2",
-   "path": "714-2",
+   "path": "7/714-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Wasserfahrzeugsteuer",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "731-1-pbg",
-   "path": "731-1-pbg",
+   "path": "7/731-1-pbg",
    "id": "nGS 32–47",
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "732-1-strg",
-   "path": "732-1-strg",
+   "path": "7/732-1-strg",
    "id": null,
    "eli": null,
    "title": "Strassengesetz",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "734-1-wbg",
-   "path": "734-1-wbg",
+   "path": "7/734-1-wbg",
    "id": "nGS 44–116",
    "eli": null,
    "title": "Wasserbaugesetz",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "734-21-rhg",
-   "path": "734-21-rhg",
+   "path": "7/734-21-rhg",
    "id": null,
    "eli": null,
    "title": "Rheingesetz",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "734-22-rhesig",
-   "path": "734-22-rhesig",
+   "path": "7/734-22-rhesig",
    "id": "nGS 2025-028",
    "eli": null,
    "title": "Gesetz über die Verfahren zur Verbesserung des Hochwasserschutzes am Rhein von der Illmündung bis zum Bodensee",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "734-31",
-   "path": "734-31",
+   "path": "7/734-31",
    "id": "nGS 38–110",
    "eli": null,
    "title": "Linthgesetz",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "735-1-entg",
-   "path": "735-1-entg",
+   "path": "7/735-1-entg",
    "id": "nGS 19–91",
    "eli": null,
    "title": "Enteignungsgesetz",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "737-1-gwe",
-   "path": "737-1-gwe",
+   "path": "7/737-1-gwe",
    "id": "nGS 28–18",
    "eli": null,
    "title": "Gesetz über Wohnbau- und Eigentumsförderung",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "737-7",
-   "path": "737-7",
+   "path": "7/737-7",
    "id": "nGS 31–20",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "741-1-eng",
-   "path": "741-1-eng",
+   "path": "7/741-1-eng",
    "id": null,
    "eli": null,
    "title": "Energiegesetz",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "741-2",
-   "path": "741-2",
+   "path": "7/741-2",
    "id": "nGS 46–29",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Stromversorgungsgesetzgebung",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "751-1-gng",
-   "path": "751-1-gng",
+   "path": "7/751-1-gng",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gewässernutzung",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "752-2-gschvg",
-   "path": "752-2-gschvg",
+   "path": "7/752-2-gschvg",
    "id": null,
    "eli": null,
    "title": "Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "760-1-geoig-sg",
-   "path": "760-1-geoig-sg",
+   "path": "7/760-1-geoig-sg",
    "id": "nGS 2019-035",
    "eli": null,
    "title": "Geoinformationsgesetz",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "811-1-stg",
-   "path": "811-1-stg",
+   "path": "8/811-1-stg",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "813-1-fag",
-   "path": "813-1-fag",
+   "path": "8/813-1-fag",
    "id": null,
    "eli": null,
    "title": "Finanzausgleichsgesetz",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "814-1-ggs",
-   "path": "814-1-ggs",
+   "path": "8/814-1-ggs",
    "id": "nGS 35–64",
    "eli": null,
    "title": "Gesetz über die Durchführung der Grundstückschätzung",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "816-1",
-   "path": "816-1",
+   "path": "8/816-1",
    "id": "nGS 38–22",
    "eli": null,
    "title": "Gesetz über die Kursaalabgabe",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "851-1",
-   "path": "851-1",
+   "path": "8/851-1",
    "id": "nGS 10–81",
    "eli": null,
    "title": "Gesetz über das Salzregal",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "852-1",
-   "path": "852-1",
+   "path": "8/852-1",
    "id": "nGS GS 12, 258",
    "eli": null,
    "title": "Gesetz über den Bergbau",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "853-1-jg",
-   "path": "853-1-jg",
+   "path": "8/853-1-jg",
    "id": "nGS 31–50",
    "eli": null,
    "title": "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume (Jagdgesetz)",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "854-1",
-   "path": "854-1",
+   "path": "8/854-1",
    "id": "nGS 44–31",
    "eli": null,
    "title": "Gesetz über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen (Fischereigesetz)",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "861-2-kbg",
-   "path": "861-2-kbg",
+   "path": "8/861-2-kbg",
    "id": null,
    "eli": null,
    "title": "Kantonalbankgesetz",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "864-1-pkg",
-   "path": "864-1-pkg",
+   "path": "8/864-1-pkg",
    "id": "nGS 2013-009",
    "eli": null,
    "title": "Gesetz über die St.Galler Pensionskasse",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "871-1-fsg",
-   "path": "871-1-fsg",
+   "path": "8/871-1-fsg",
    "id": "nGS 5, 511",
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "872-1",
-   "path": "872-1",
+   "path": "8/872-1",
    "id": "nGS GS 11, 414",
    "eli": null,
    "title": "Gesetz über Beitragsleistung von Feuerversicherungsgesellschaften zu Feuerlöschzwecken",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "873-1-gvg",
-   "path": "873-1-gvg",
+   "path": "8/873-1-gvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gebäudeversicherung",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "911-1-eg-zgb",
-   "path": "911-1-eg-zgb",
+   "path": "9/911-1-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "911-51-givu",
-   "path": "911-51-givu",
+   "path": "9/911-51-givu",
    "id": "nGS 34–118",
    "eli": null,
    "title": "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "912-5-eg-kes",
-   "path": "912-5-eg-kes",
+   "path": "9/912-5-eg-kes",
    "id": "nGS 47–149",
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "914-1",
-   "path": "914-1",
+   "path": "9/914-1",
    "id": "nGS 38–76",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "921-1-uestg",
-   "path": "921-1-uestg",
+   "path": "9/921-1-uestg",
    "id": "nGS 20–17",
    "eli": null,
    "title": "Übertretungsstrafgesetz",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "941-1-gerg",
-   "path": "941-1-gerg",
+   "path": "9/941-1-gerg",
    "id": null,
    "eli": null,
    "title": "Gerichtsgesetz",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "951-1-vrp",
-   "path": "951-1-vrp",
+   "path": "9/951-1-vrp",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwaltungsrechtspflege",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "963-70-anwg",
-   "path": "963-70-anwg",
+   "path": "9/963-70-anwg",
    "id": "nGS 38–38",
    "eli": null,
    "title": "Anwaltsgesetz",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "971-1",
-   "path": "971-1",
+   "path": "9/971-1",
    "id": "nGS 15–79",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "113-1",
-   "path": "113-1",
+   "path": "1/113-1",
    "id": "nGS 16–70",
    "eli": null,
    "title": "Wappenverordnung",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "121-11-brv",
-   "path": "121-11-brv",
+   "path": "1/121-11-brv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das St.Galler Bürgerrecht",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "125-11",
-   "path": "125-11",
+   "path": "1/125-11",
    "id": "nGS 2025-053",
    "eli": null,
    "title": "Verordnung über die gemischte Unterschriftensammlung",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "125-31",
-   "path": "125-31",
+   "path": "1/125-31",
    "id": null,
    "eli": null,
    "title": "Verordnung über das stehende Stimmregister",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "131-11-geschkr",
-   "path": "131-11-geschkr",
+   "path": "1/131-11-geschkr",
    "id": "nGS 14–85",
    "eli": null,
    "title": "Geschäftsreglement des Kantonsrates",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "141-3-geschr",
-   "path": "141-3-geschr",
+   "path": "1/141-3-geschr",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement der Regierung und der Staatskanzlei",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "141-41-delv",
-   "path": "141-41-delv",
+   "path": "1/141-41-delv",
    "id": "nGS 46–2",
    "eli": null,
    "title": "Delegationsverordnung",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "141-81",
-   "path": "141-81",
+   "path": "1/141-81",
    "id": "nGS 46–101",
    "eli": null,
    "title": "Verordnung über die Raumnutzung im Regierungsgebäude",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "142-21",
-   "path": "142-21",
+   "path": "1/142-21",
    "id": "nGS 39-29",
    "eli": null,
    "title": "Verordnung über die Informatiksicherheit",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "142-22",
-   "path": "142-22",
+   "path": "1/142-22",
    "id": "nGS 2022-008",
    "eli": null,
    "title": "Verordnung über die digitale Postbearbeitung in der Staatsverwaltung",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "142-31",
-   "path": "142-31",
+   "path": "1/142-31",
    "id": "nGS 2025-055",
    "eli": null,
    "title": "Verordnung über das E-Login",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "143-4-eva-ms",
-   "path": "143-4-eva-ms",
+   "path": "1/143-4-eva-ms",
    "id": null,
    "eli": null,
    "title": "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "143-7-vvk",
-   "path": "143-7-vvk",
+   "path": "1/143-7-vvk",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Versicherungskasse für das Staatspersonal",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "143-11-persv",
-   "path": "143-11-persv",
+   "path": "1/143-11-persv",
    "id": "nGS 47–32",
    "eli": null,
    "title": "Personalverordnung",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "143-23",
-   "path": "143-23",
+   "path": "1/143-23",
    "id": "nGS 47–111",
    "eli": null,
    "title": "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2026",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "143-24",
-   "path": "143-24",
+   "path": "1/143-24",
    "id": "nGS 2020-121",
    "eli": null,
    "title": "Verordnung zur Durchführung der Überprüfung der Lohngleichheitsanalysen",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "143-28-ausfv",
-   "path": "143-28-ausfv",
+   "path": "1/143-28-ausfv",
    "id": "nGS 2014-004",
    "eli": null,
    "title": "Verordnung über die Beteiligung der Versicherten an der Ausfinanzierung der St.Galler Pensionskasse",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "143-70",
-   "path": "143-70",
+   "path": "1/143-70",
    "id": "nGS 47–81",
    "eli": null,
    "title": "Reglement über die Teilliquidation der Versicherungskasse für das Staatspersonal",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "143-71",
-   "path": "143-71",
+   "path": "1/143-71",
    "id": "nGS 29–1",
    "eli": null,
    "title": "Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "143-210-besvmp",
-   "path": "143-210-besvmp",
+   "path": "1/143-210-besvmp",
    "id": null,
    "eli": null,
    "title": "Besoldungsverordnung für Magistratspersonen",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "143-211-lfvmp",
-   "path": "143-211-lfvmp",
+   "path": "1/143-211-lfvmp",
    "id": "nGS 2015-004",
    "eli": null,
    "title": "Verordnung über die Lohnfortzahlung für Magistratspersonen",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "145-1",
-   "path": "145-1",
+   "path": "1/145-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx)",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "145-2",
-   "path": "145-2",
+   "path": "1/145-2",
    "id": "nGS 2016-040",
    "eli": null,
    "title": "Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen im Zusammenhang mit der Einsitznahme in Organe von Organisationen mit kantonaler Beteiligung (Vergütungsverordnung)",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "146-11",
-   "path": "146-11",
+   "path": "1/146-11",
    "id": "nGS 47–83",
    "eli": null,
    "title": "Statistikverordnung",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "147-11-vaa",
-   "path": "147-11-vaa",
+   "path": "1/147-11-vaa",
    "id": "nGS 2019-029",
    "eli": null,
    "title": "Verordnung über Aktenführung und Archivierung",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "151-51",
-   "path": "151-51",
+   "path": "1/151-51",
    "id": "nGS 40–67",
    "eli": null,
    "title": "Verordnung über die öffentliche Beurkundung und die Beglaubigung",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "151-53-fhgv",
-   "path": "151-53-fhgv",
+   "path": "1/151-53-fhgv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Finanzhaushalt der Gemeinden",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "161-5",
-   "path": "161-5",
+   "path": "1/161-5",
    "id": "nGS 16–54",
    "eli": null,
    "title": "Vereidigungsverordnung",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "161-11",
-   "path": "161-11",
+   "path": "1/161-11",
    "id": "nGS 16–38",
    "eli": null,
    "title": "Verordnung über die Sicherheitsleistung von Behördemitgliedern und Angestellten",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "211-21-vsad",
-   "path": "211-21-vsad",
+   "path": "2/211-21-vsad",
    "id": "nGS 40–53",
    "eli": null,
    "title": "Verordnung über den Schulärztlichen Dienst",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "211-51-stipv",
-   "path": "211-51-stipv",
+   "path": "2/211-51-stipv",
    "id": null,
    "eli": null,
    "title": "Stipendienverordnung",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "211-54",
-   "path": "211-54",
+   "path": "2/211-54",
    "id": "nGS 2024-047",
    "eli": null,
    "title": "Reglement über den Ausbildungsfonds für den Kanton St.Gallen",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "211-731",
-   "path": "211-731",
+   "path": "2/211-731",
    "id": "nGS 2019-037",
    "eli": null,
    "title": "Verordnung über die Umsetzung der IT-Bildungsoffensive",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "212-12",
-   "path": "212-12",
+   "path": "2/212-12",
    "id": "nGS 2022-064",
    "eli": null,
    "title": "Verordnung über die Vergütungen an Volksschulträger für rückwirkende Entschädigungen an Lehrpersonen für Pausenaufsichten im Kindergarten",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "213-12-vvu",
-   "path": "213-12-vvu",
+   "path": "2/213-12-vvu",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Volksschulunterricht",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "213-13-szpv",
-   "path": "213-13-szpv",
+   "path": "2/213-13-szpv",
    "id": "nGS 17-2",
    "eli": null,
    "title": "Schulzahnpflegeverordnung",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "213-14-vpvl",
-   "path": "213-14-vpvl",
+   "path": "2/213-14-vpvl",
    "id": "nGS 34-45",
    "eli": null,
    "title": "Verordnung zum Personalrecht der Volksschul-Lehrpersonen",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "213-550-vlvk",
-   "path": "213-550-vlvk",
+   "path": "2/213-550-vlvk",
    "id": null,
    "eli": null,
    "title": "Verordnung über die kantonale Lehrerversicherungskasse",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "213-551",
-   "path": "213-551",
+   "path": "2/213-551",
    "id": "nGS 7, 829",
    "eli": null,
    "title": "Verordnung über die Teuerungszulagen an die Rentenbezüger der kantonalen Lehrerversicherungskasse",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "213-552",
-   "path": "213-552",
+   "path": "2/213-552",
    "id": "nGS 47–110",
    "eli": null,
    "title": "Reglement über die Teilliquidation der kantonalen Lehrerversicherungskasse",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "213-951",
-   "path": "213-951",
+   "path": "2/213-951",
    "id": "nGS 25–76",
    "eli": null,
    "title": "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen (Sonderschulverordnung)",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "215-11-msv",
-   "path": "215-11-msv",
+   "path": "2/215-11-msv",
    "id": "nGS 47–70",
    "eli": null,
    "title": "Mittelschulverordnung",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "215-110",
-   "path": "215-110",
+   "path": "2/215-110",
    "id": "nGS 46–104",
    "eli": null,
    "title": "Aufnahmereglement der Mittelschule",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "215-111",
-   "path": "215-111",
+   "path": "2/215-111",
    "id": "nGS 46–105",
    "eli": null,
    "title": "Aufnahmereglement des Untergymnasiums",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "216-10",
-   "path": "216-10",
+   "path": "2/216-10",
    "id": "nGS 2016-004",
    "eli": null,
    "title": "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Pädagogischen Hochschule St.Gallen",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "216-11",
-   "path": "216-11",
+   "path": "2/216-11",
    "id": null,
    "eli": null,
    "title": "Personalverordnung der Pädagogischen Hochschule St.Gallen",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "216-12",
-   "path": "216-12",
+   "path": "2/216-12",
    "id": "nGS 42–110",
    "eli": null,
    "title": "Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studium an der Pädagogischen Hochschule St.Gallen",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "217-14",
-   "path": "217-14",
+   "path": "2/217-14",
    "id": "nGS 2016-005",
    "eli": null,
    "title": "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "217-18",
-   "path": "217-18",
+   "path": "2/217-18",
    "id": "nGS 2026-023",
    "eli": null,
    "title": "Reglement über die Beschränkung der Studierendenzahl auf der Master-Stufe der Universität St.Gallen",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "217-32",
-   "path": "217-32",
+   "path": "2/217-32",
    "id": null,
    "eli": null,
    "title": "Personalreglement der Universität St.Gallen (HSG)",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "218-312",
-   "path": "218-312",
+   "path": "2/218-312",
    "id": "nGS 2021-083",
    "eli": null,
    "title": "Personalreglement",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "218-313",
-   "path": "218-313",
+   "path": "2/218-313",
    "id": "nGS 2022-024",
    "eli": null,
    "title": "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Ost – Ostschweizer Fachhochschule",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "219-11-vh",
-   "path": "219-11-vh",
+   "path": "2/219-11-vh",
    "id": "nGS 2023-068",
    "eli": null,
    "title": "Verordnung über die privaten Hochschulen",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "230-311-mar",
-   "path": "230-311-mar",
+   "path": "2/230-311-mar",
    "id": null,
    "eli": null,
    "title": "Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement)",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "230-312",
-   "path": "230-312",
+   "path": "2/230-312",
    "id": "nGS 43–117",
    "eli": null,
    "title": "Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "230-313",
-   "path": "230-313",
+   "path": "2/230-313",
    "id": "nGS 43–118",
    "eli": null,
    "title": "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "230-320",
-   "path": "230-320",
+   "path": "2/230-320",
    "id": "nGS 2020-005",
    "eli": null,
    "title": "Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "231-11",
-   "path": "231-11",
+   "path": "2/231-11",
    "id": null,
    "eli": null,
    "title": "Berufsbildungsverordnung",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "231-14-bmv",
-   "path": "231-14-bmv",
+   "path": "2/231-14-bmv",
    "id": "nGS 2015-067",
    "eli": null,
    "title": "Berufsmaturitätsverordnung",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "231-31-eva-bs",
-   "path": "231-31-eva-bs",
+   "path": "2/231-31-eva-bs",
    "id": "nGS 40–38",
    "eli": null,
    "title": "Ergänzende Verordnung über das Arbeitsverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "271-52",
-   "path": "271-52",
+   "path": "2/271-52",
    "id": "nGS 36–37",
    "eli": null,
    "title": "Verordnung über das Strahlen",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "271-53",
-   "path": "271-53",
+   "path": "2/271-53",
    "id": "nGS 2025-015",
    "eli": null,
    "title": "Verordnung über die Sicherung und Überlieferung von Naturkörpern",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "275-11-kfv",
-   "path": "275-11-kfv",
+   "path": "2/275-11-kfv",
    "id": "nGS 31–78",
    "eli": null,
    "title": "Kulturförderungsverordnung",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "276-11-biblv",
-   "path": "276-11-biblv",
+   "path": "2/276-11-biblv",
    "id": "nGS 2015-024",
    "eli": null,
    "title": "Bibliotheksverordnung",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "277-11-vukg",
-   "path": "277-11-vukg",
+   "path": "2/277-11-vukg",
    "id": "nGS 2018-052",
    "eli": null,
    "title": "Verordnung über Kantonsbeiträge an unbewegliche Kulturgüter",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "277-12-kev",
-   "path": "277-12-kev",
+   "path": "2/277-12-kev",
    "id": "nGS 2019-048",
    "eli": null,
    "title": "Kulturerbeverordnung",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "311-5-venae",
-   "path": "311-5-venae",
+   "path": "3/311-5-venae",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Ärzte für amtliche Verrichtungen",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "311-12-vsp",
-   "path": "311-12-vsp",
+   "path": "3/311-12-vsp",
    "id": "nGS 45–45",
    "eli": null,
    "title": "Verordnung über den Schutz vor Passivrauchen",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "312-0-vmb",
-   "path": "312-0-vmb",
+   "path": "3/312-0-vmb",
    "id": "nGS 46–90",
    "eli": null,
    "title": "Verordnung über die Ausübung der medizinischen Berufe",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "312-1-vbg",
-   "path": "312-1-vbg",
+   "path": "3/312-1-vbg",
    "id": "nGS 46–91",
    "eli": null,
    "title": "Verordnung über die Ausübung von Berufen der Gesundheitspflege",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "312-21",
-   "path": "312-21",
+   "path": "3/312-21",
    "id": "nGS 2024-048",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "312-32",
-   "path": "312-32",
+   "path": "3/312-32",
    "id": "nGS 2017-039",
    "eli": null,
    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "312-311",
-   "path": "312-311",
+   "path": "3/312-311",
    "id": null,
    "eli": null,
    "title": "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "313-1-vepg",
-   "path": "313-1-vepg",
+   "path": "3/313-1-vepg",
    "id": "nGS 21–127",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Gesetzgebung über übertragbare Krankheiten",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "313-2",
-   "path": "313-2",
+   "path": "3/313-2",
    "id": "nGS 2020-009",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Covid-19-Verordnung internationaler Personenverkehr",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "313-5-vss",
-   "path": "313-5-vss",
+   "path": "3/313-5-vss",
    "id": "nGS 2, 484",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "313-51-ev-nissg",
-   "path": "313-51-ev-nissg",
+   "path": "3/313-51-ev-nissg",
    "id": "nGS 2021-032",
    "eli": null,
    "title": "Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "313-75",
-   "path": "313-75",
+   "path": "3/313-75",
    "id": "nGS 36-8",
    "eli": null,
    "title": "Naturbäderverordnung",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "314-3",
-   "path": "314-3",
+   "path": "3/314-3",
    "id": "nGS 46–93",
    "eli": null,
    "title": "Heilmittelverordnung",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "314-5-vbetmg",
-   "path": "314-5-vbetmg",
+   "path": "3/314-5-vbetmg",
    "id": "nGS 20–58",
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über die Betäubungsmittel",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "314-52",
-   "path": "314-52",
+   "path": "3/314-52",
    "id": "nGS 45–9",
    "eli": null,
    "title": "Verordnung über die Meldepflicht bei Anbau von Hanf",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "315-11-vlk",
-   "path": "315-11-vlk",
+   "path": "3/315-11-vlk",
    "id": "nGS 31–80",
    "eli": null,
    "title": "Verordnung über die Lebensmittelkontrolle",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "321-12-patv",
-   "path": "321-12-patv",
+   "path": "3/321-12-patv",
    "id": "nGS 2017-017",
    "eli": null,
    "title": "Verordnung über die Rechtsstellung der Patientinnen und Patienten",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "325-11-veg",
-   "path": "325-11-veg",
+   "path": "3/325-11-veg",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "325-51",
-   "path": "325-51",
+   "path": "3/325-51",
    "id": "nGS 20–24",
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über die Schwangerschaftsberatungsstellen",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "331-21",
-   "path": "331-21",
+   "path": "3/331-21",
    "id": "nGS 46–8",
    "eli": null,
    "title": "Verordnung über die Pflegefinanzierung",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "331-111",
-   "path": "331-111",
+   "path": "3/331-111",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "331-112",
-   "path": "331-112",
+   "path": "3/331-112",
    "id": "nGS 2022-018",
    "eli": null,
    "title": "Verordnung über die Einschränkung der Kostenübernahme des Kantons bei bestimmten elektiven Eingriffen",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "331-539",
-   "path": "331-539",
+   "path": "3/331-539",
    "id": "nGS 32–31",
    "eli": null,
    "title": "Verordnung über die Kostenübernahme bei ausserkantonalem Spitalaufenthalt",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "351-52",
-   "path": "351-52",
+   "path": "3/351-52",
    "id": null,
    "eli": null,
    "title": "Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "351-53-vkb",
-   "path": "351-53-vkb",
+   "path": "3/351-53-vkb",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "361-11",
-   "path": "361-11",
+   "path": "3/361-11",
    "id": null,
    "eli": null,
    "title": "Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "371-11",
-   "path": "371-11",
+   "path": "3/371-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "372-11",
-   "path": "372-11",
+   "path": "3/372-11",
    "id": "nGS 30–46",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über Elternschaftsbeiträge",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "381-11-vge",
-   "path": "381-11-vge",
+   "path": "3/381-11-vge",
    "id": "nGS 48–37",
    "eli": null,
    "title": "Verordnung über gemischte Einrichtungen",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "381-12",
-   "path": "381-12",
+   "path": "3/381-12",
    "id": "nGS 38–11",
    "eli": null,
    "title": "Asylverordnung",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "381-18",
-   "path": "381-18",
+   "path": "3/381-18",
    "id": "nGS 39–41",
    "eli": null,
    "title": "Verordnung über private Betagten- und Pflegeheime",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "381-19-pqv",
-   "path": "381-19-pqv",
+   "path": "3/381-19-pqv",
    "id": "nGS 2016-012",
    "eli": null,
    "title": "Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "381-21",
-   "path": "381-21",
+   "path": "3/381-21",
    "id": "nGS 2019-103",
    "eli": null,
    "title": "Verordnung über die anrechenbaren Kosten bei Unterbringung Minderjähriger",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "381-41-behv",
-   "path": "381-41-behv",
+   "path": "3/381-41-behv",
    "id": "nGS 48–38",
    "eli": null,
    "title": "Verordnung über die soziale Sicherung und Integration von Menschen mit Behinderung",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "387-21",
-   "path": "387-21",
+   "path": "3/387-21",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "411-5",
-   "path": "411-5",
+   "path": "4/411-5",
    "id": "nGS 2, 67",
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "411-15",
-   "path": "411-15",
+   "path": "4/411-15",
    "id": "nGS 26–138",
    "eli": null,
    "title": "Verordnung über die Sektionschefs",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "413-11",
-   "path": "413-11",
+   "path": "4/413-11",
    "id": "nGS 44–83",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "431-11",
-   "path": "431-11",
+   "path": "4/431-11",
    "id": "nGS 46–18",
    "eli": null,
    "title": "Verordnung zum Gesetz über den Vollzug der wirtschaftlichen Landesversorgung",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "451-11-pv",
-   "path": "451-11-pv",
+   "path": "4/451-11-pv",
    "id": "nGS 15-70",
    "eli": null,
    "title": "Polizeiverordnung",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "451-12",
-   "path": "451-12",
+   "path": "4/451-12",
    "id": "nGS 41-55",
    "eli": null,
    "title": "Verordnung über die polizeilichen Datenverarbeitungssysteme",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "451-13",
-   "path": "451-13",
+   "path": "4/451-13",
    "id": "nGS 15-71",
    "eli": null,
    "title": "Privatdetektivverordnung",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "451-14",
-   "path": "451-14",
+   "path": "4/451-14",
    "id": "nGS 40–14",
    "eli": null,
    "title": "Verordnung über die Ausübung von Bewachungs-, Ordnungs- und Sicherheitsaufgaben",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "451-22",
-   "path": "451-22",
+   "path": "4/451-22",
    "id": "nGS 15-72",
    "eli": null,
    "title": "Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "452-4",
-   "path": "452-4",
+   "path": "4/452-4",
    "id": "nGS 36–41",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "452-15",
-   "path": "452-15",
+   "path": "4/452-15",
    "id": "nGS 34–34",
    "eli": null,
    "title": "Verordnung zur eidgenössischen Waffengesetzgebung",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "453-7",
-   "path": "453-7",
+   "path": "4/453-7",
    "id": "nGS 43–22",
    "eli": null,
    "title": "Verordnung über die Gebühren zur Bundesgesetzgebung über die Ausländerinnen und Ausländer",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "453-11",
-   "path": "453-11",
+   "path": "4/453-11",
    "id": "nGS 2013-016",
    "eli": null,
    "title": "Verordnung über die kantonale Einwohnerdatenplattform",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "453-31",
-   "path": "453-31",
+   "path": "4/453-31",
    "id": "nGS 45–35",
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "453-51",
-   "path": "453-51",
+   "path": "4/453-51",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "455-11",
-   "path": "455-11",
+   "path": "4/455-11",
    "id": "nGS 13-42",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über Geldspiele",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "455-315",
-   "path": "455-315",
+   "path": "4/455-315",
    "id": "nGS 43–152",
    "eli": null,
    "title": "Verordnung über den Sportfonds",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "456-11-huv",
-   "path": "456-11-huv",
+   "path": "4/456-11-huv",
    "id": "nGS 2019-089",
    "eli": null,
    "title": "Hundeverordnung",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "458-11",
-   "path": "458-11",
+   "path": "4/458-11",
    "id": "nGS 5, 81",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Friedhöfe und die Bestattungen",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "511-11",
-   "path": "511-11",
+   "path": "5/511-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur Gesetzgebung über die Arbeit in Industrie, Gewerbe und Handel",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "511-31",
-   "path": "511-31",
+   "path": "5/511-31",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über die Heimarbeit",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "512-11",
-   "path": "512-11",
+   "path": "5/512-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zur eidgenössischen Entsendegesetzgebung",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "514-1",
-   "path": "514-1",
+   "path": "5/514-1",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "517-11",
-   "path": "517-11",
+   "path": "5/517-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "551-1",
-   "path": "551-1",
+   "path": "5/551-1",
    "id": "nGS 22–84",
    "eli": null,
    "title": "Verordnung über das Messwesen",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "552-11",
-   "path": "552-11",
+   "path": "5/552-11",
    "id": "nGS 39–89",
    "eli": null,
    "title": "Verordnung zum Gesetz über Ruhetag und Ladenöffnung",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "552-21",
-   "path": "552-21",
+   "path": "5/552-21",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über das Gewerbe der Reisenden",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "553-12",
-   "path": "553-12",
+   "path": "5/553-12",
    "id": "nGS 2020-083",
    "eli": null,
    "title": "Verordnung über Kurse und Prüfungen in Lebensmittelhygiene und Suchtprävention",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "556-11",
-   "path": "556-11",
+   "path": "5/556-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über den Konsumkredit",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "559-11",
-   "path": "559-11",
+   "path": "5/559-11",
    "id": "nGS 2014-020",
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über Risikoaktivitäten",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "561-71",
-   "path": "561-71",
+   "path": "5/561-71",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über die Bekanntgabe von Preisen",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "575-11",
-   "path": "575-11",
+   "path": "5/575-11",
    "id": null,
    "eli": null,
    "title": "Tourismusverordnung",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "577-311",
-   "path": "577-311",
+   "path": "5/577-311",
    "id": "nGS, Beschluss vom 2016-02-15",
    "eli": null,
    "title": "Geschäftsreglement «RhySearch»",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "610-11-lav",
-   "path": "610-11-lav",
+   "path": "6/610-11-lav",
    "id": "nGS 37–92",
    "eli": null,
    "title": "Landwirtschaftsverordnung",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "633-11",
-   "path": "633-11",
+   "path": "6/633-11",
    "id": "nGS 12-71",
    "eli": null,
    "title": "Vollzugsverordnung zum Meliorationsgesetz",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "633-31",
-   "path": "633-31",
+   "path": "6/633-31",
    "id": "nGS 2, 357",
    "eli": null,
    "title": "Reglement über Organisation und Geschäftsordnung der Melioration der Rheinebene",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "643-12-vtg",
-   "path": "643-12-vtg",
+   "path": "6/643-12-vtg",
    "id": "nGS 42–125",
    "eli": null,
    "title": "Verordnung über die Tiergesundheit",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "643-71",
-   "path": "643-71",
+   "path": "6/643-71",
    "id": "nGS 28–35",
    "eli": null,
    "title": "Verordnung über den Tarif des Instituts für klinische Mikrobiologie und Immunologie für veterinär-medizinische Untersuchungen",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "643-72",
-   "path": "643-72",
+   "path": "6/643-72",
    "id": "nGS 46–28",
    "eli": null,
    "title": "Verordnung über Entschädigungen und Gebühren im Veterinärwesen",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "645-1-vts",
-   "path": "645-1-vts",
+   "path": "6/645-1-vts",
    "id": "nGS 17–86",
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über den Tierschutz",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "651-7",
-   "path": "651-7",
+   "path": "6/651-7",
    "id": "nGS GS 19, 338",
    "eli": null,
    "title": "Reglement über die Bewirtschaftung der Staatswaldungen",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "651-11",
-   "path": "651-11",
+   "path": "6/651-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "671-1-nsv",
-   "path": "671-1-nsv",
+   "path": "6/671-1-nsv",
    "id": "nGS 10-63",
    "eli": null,
    "title": "Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere (Naturschutzverordnung)",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "671-71",
-   "path": "671-71",
+   "path": "6/671-71",
    "id": "nGS 27–41",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "672-11",
-   "path": "672-11",
+   "path": "6/672-11",
    "id": "nGS 47–22",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "672-51",
-   "path": "672-51",
+   "path": "6/672-51",
    "id": "nGS 43–28",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zur eidgenössischen Chemikaliengesetzgebung",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "710-51-vov",
-   "path": "710-51-vov",
+   "path": "7/710-51-vov",
    "id": "nGS 2016-016",
    "eli": null,
    "title": "Verordnung über den öffentlichen Verkehr",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "711-1",
-   "path": "711-1",
+   "path": "7/711-1",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum eidgenössischen Strassenverkehrsgesetz",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "711-3",
-   "path": "711-3",
+   "path": "7/711-3",
    "id": "nGS 12–37",
    "eli": null,
    "title": "Verordnung über den Verkehr mit Raupenfahrzeugen",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "711-73-svav",
-   "path": "711-73-svav",
+   "path": "7/711-73-svav",
    "id": "nGS 44–25",
    "eli": null,
    "title": "Verordnung über die Strassenverkehrsabgaben",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "712-11",
-   "path": "712-11",
+   "path": "7/712-11",
    "id": "nGS bGS 3, 264",
    "eli": null,
    "title": "Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte (Reglement IKSS)",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "714-11",
-   "path": "714-11",
+   "path": "7/714-11",
    "id": "nGS 15-18",
    "eli": null,
    "title": "Schifffahrtsverordnung",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "714-21",
-   "path": "714-21",
+   "path": "7/714-21",
    "id": "nGS 10-97",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Wasserfahrzeugsteuer",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "715-1",
-   "path": "715-1",
+   "path": "7/715-1",
    "id": "nGS GS 20, 21",
    "eli": null,
    "title": "Vollzugsverordnung zu den eidgenössischen Vorschriften über die Luftfahrt",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "716-1",
-   "path": "716-1",
+   "path": "7/716-1",
    "id": "nGS 28-79",
    "eli": null,
    "title": "Verordnung zum eidgenössischen Rohrleitungsgesetz",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "731-11-pbv",
-   "path": "731-11-pbv",
+   "path": "7/731-11-pbv",
    "id": "nGS 9, 476",
    "eli": null,
    "title": "Verordnung zum Planungs- und Baugesetz",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "731-12",
-   "path": "731-12",
+   "path": "7/731-12",
    "id": "nGS 2016-032",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über Zweitwohnungen",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "732-11-strv",
-   "path": "732-11-strv",
+   "path": "7/732-11-strv",
    "id": "nGS 23-82",
    "eli": null,
    "title": "Strassenverordnung",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "732-12-kpv",
-   "path": "732-12-kpv",
+   "path": "7/732-12-kpv",
    "id": "nGS 47–143",
    "eli": null,
    "title": "Verordnung über den Klosterplatz in St.Gallen",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "733-1-immov",
-   "path": "733-1-immov",
+   "path": "7/733-1-immov",
    "id": "nGS 2016-033",
    "eli": null,
    "title": "Immobilienverordnung",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "734-11-wbv",
-   "path": "734-11-wbv",
+   "path": "7/734-11-wbv",
    "id": "nGS 45–18",
    "eli": null,
    "title": "Wasserbauverordnung",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "734-211",
-   "path": "734-211",
+   "path": "7/734-211",
    "id": "nGS 28–100",
    "eli": null,
    "title": "Verordnung über die Wasserwehr am Alpenrhein und Linthkanal",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "735-5",
-   "path": "735-5",
+   "path": "7/735-5",
    "id": "nGS GS 20, 1120",
    "eli": null,
    "title": "Verordnung über die Zuständigkeit zur Beurteilung von Schadenersatzansprüchen nach Art. 15 des eidgenössischen Enteignungsgesetzes",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "737-11-vgwe",
-   "path": "737-11-vgwe",
+   "path": "7/737-11-vgwe",
    "id": "nGS 28–20",
    "eli": null,
    "title": "Verordnung zum Gesetz über Wohnbau- und Eigentumsförderung",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "737-51",
-   "path": "737-51",
+   "path": "7/737-51",
    "id": "nGS 5, 135",
    "eli": null,
    "title": "Vollzugsverordnung zum Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "738-3",
-   "path": "738-3",
+   "path": "7/738-3",
    "id": "nGS 33–72",
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über Investitionshilfe für Berggebiete",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "741-11-env",
-   "path": "741-11-env",
+   "path": "7/741-11-env",
    "id": null,
    "eli": null,
    "title": "Energieverordnung",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "741-12-enfov",
-   "path": "741-12-enfov",
+   "path": "7/741-12-enfov",
    "id": "nGS 47–145",
    "eli": null,
    "title": "Verordnung über Förderungsbeiträge nach dem Energiegesetz",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "751-11",
-   "path": "751-11",
+   "path": "7/751-11",
    "id": "nGS 2, 134",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Gewässernutzung",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "751-12",
-   "path": "751-12",
+   "path": "7/751-12",
    "id": "nGS 34–14",
    "eli": null,
    "title": "Verordnung über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "751-13",
-   "path": "751-13",
+   "path": "7/751-13",
    "id": "nGS 1, 435",
    "eli": null,
    "title": "Verordnung über den Materialbezug aus öffentlichen Gewässern",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "752-21-gschvv",
-   "path": "752-21-gschvv",
+   "path": "7/752-21-gschvv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "760-11",
-   "path": "760-11",
+   "path": "7/760-11",
    "id": "nGS 2019-057",
    "eli": null,
    "title": "Geoinformationsverordnung",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "760-12",
-   "path": "760-12",
+   "path": "7/760-12",
    "id": "nGS 2019-038",
    "eli": null,
    "title": "Vermessungsverordnung",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "811-11-stv",
-   "path": "811-11-stv",
+   "path": "8/811-11-stv",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "811-12",
-   "path": "811-12",
+   "path": "8/811-12",
    "id": "nGS 2023-061",
    "eli": null,
    "title": "Verordnung über den Ausgleich der Folgen der kalten Progression",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "813-11",
-   "path": "813-11",
+   "path": "8/813-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Finanzausgleichsgesetz",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "813-52",
-   "path": "813-52",
+   "path": "8/813-52",
    "id": "nGS 41-86",
    "eli": null,
    "title": "Reglement über den Finanzausgleich",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "814-11-vgs",
-   "path": "814-11-vgs",
+   "path": "8/814-11-vgs",
    "id": "nGS 36–23",
    "eli": null,
    "title": "Verordnung über die Durchführung der Grundstückschätzung",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "815-1",
-   "path": "815-1",
+   "path": "8/815-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die direkte Bundessteuer",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "815-5",
-   "path": "815-5",
+   "path": "8/815-5",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Verrechnungssteuer",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "815-6",
-   "path": "815-6",
+   "path": "8/815-6",
    "id": "nGS 34–19",
    "eli": null,
    "title": "Verordnung über die pauschale Steueranrechnung",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "816-11",
-   "path": "816-11",
+   "path": "8/816-11",
    "id": "nGS 38–23",
    "eli": null,
    "title": "Verordnung über Veranlagung und Bezug der Kursaalabgabe",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "821-1-vgv",
-   "path": "821-1-vgv",
+   "path": "8/821-1-vgv",
    "id": "nGS 7, 568",
    "eli": null,
    "title": "Verordnung über Kosten und Entschädigungen im Verwaltungsverfahren (Verwaltungsgebührenverordnung)",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "831-1-fhv",
-   "path": "831-1-fhv",
+   "path": "8/831-1-fhv",
    "id": "nGS 32–25",
    "eli": null,
    "title": "Finanzhaushaltsverordnung",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "841-11-vob",
-   "path": "841-11-vob",
+   "path": "8/841-11-vob",
    "id": "nGS 45–62",
    "eli": null,
    "title": "Verordnung über das öffentliche Beschaffungswesen",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "853-11-jv",
-   "path": "853-11-jv",
+   "path": "8/853-11-jv",
    "id": "nGS 31–51",
    "eli": null,
    "title": "Jagdverordnung",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "853-15-vjp",
-   "path": "853-15-vjp",
+   "path": "8/853-15-vjp",
    "id": "nGS 26–21",
    "eli": null,
    "title": "Verordnung über die Jagdprüfung",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "853-111",
-   "path": "853-111",
+   "path": "8/853-111",
    "id": "nGS 2016-051",
    "eli": null,
    "title": "Verordnung über die Jagdvorschriften",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "854-11-fv",
-   "path": "854-11-fv",
+   "path": "8/854-11-fv",
    "id": "nGS 44–32",
    "eli": null,
    "title": "Fischereiverordnung",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "854-312",
-   "path": "854-312",
+   "path": "8/854-312",
    "id": "nGS 19–48",
    "eli": null,
    "title": "Verordnung über die Fischerei im Bodensee-Obersee",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "871-3-vgte",
-   "path": "871-3-vgte",
+   "path": "8/871-3-vgte",
    "id": "nGS 2020-081",
    "eli": null,
    "title": "Verordnung über Gebühren, Tarife und Entschädigungen zum Feuerschutz",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "871-5",
-   "path": "871-5",
+   "path": "8/871-5",
    "id": "nGS 36–59",
    "eli": null,
    "title": "Vollzugsverordnung zum eidgenössischen Elektrizitätsgesetz",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "871-11-fsv",
-   "path": "871-11-fsv",
+   "path": "8/871-11-fsv",
    "id": "nGS 6, 353",
    "eli": null,
    "title": "Feuerschutzverordnung",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "873-11",
-   "path": "873-11",
+   "path": "8/873-11",
    "id": "nGS 36–94",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Gebäudeversicherung",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "873-12",
-   "path": "873-12",
+   "path": "8/873-12",
    "id": "nGS 48–45",
    "eli": null,
    "title": "Verordnung über Beiträge zur Verhütung von Elementarschäden",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "873-14",
-   "path": "873-14",
+   "path": "8/873-14",
    "id": "nGS 2021-038",
    "eli": null,
    "title": "Geschäftsreglement der Gebäudeversicherung St.Gallen",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "911-11",
-   "path": "911-11",
+   "path": "9/911-11",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "911-21",
-   "path": "911-21",
+   "path": "9/911-21",
    "id": "nGS 35–43",
    "eli": null,
    "title": "Verordnung über die Amtsnotariate",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "911-511",
-   "path": "911-511",
+   "path": "9/911-511",
    "id": "nGS 14-88",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "912-1-zstv",
-   "path": "912-1-zstv",
+   "path": "9/912-1-zstv",
    "id": null,
    "eli": null,
    "title": "Zivilstandsverordnung",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "912-3-pkv",
-   "path": "912-3-pkv",
+   "path": "9/912-3-pkv",
    "id": "nGS 48–46",
    "eli": null,
    "title": "Verordnung über die Aufnahme von Pflege- und Tagespflegekindern",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "912-4-kjv",
-   "path": "912-4-kjv",
+   "path": "9/912-4-kjv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Kinder- und Jugendheime",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "912-51",
-   "path": "912-51",
+   "path": "9/912-51",
    "id": "nGS 48–47",
    "eli": null,
    "title": "Verordnung über die Entschädigung und den Spesenersatz bei Beistandschaften",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "914-11",
-   "path": "914-11",
+   "path": "9/914-11",
    "id": "nGS 38–27",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "914-13-vgb",
-   "path": "914-13-vgb",
+   "path": "9/914-13-vgb",
    "id": "nGS 2014–041",
    "eli": null,
    "title": "Verordnung über das Grundbuch",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "914-31-gbbv",
-   "path": "914-31-gbbv",
+   "path": "9/914-31-gbbv",
    "id": "nGS 13–53",
    "eli": null,
    "title": "Grundbuchbereinigungsverordnung",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "914-41-vsaa",
-   "path": "914-41-vsaa",
+   "path": "9/914-41-vsaa",
    "id": "nGS GS 20, 14",
    "eli": null,
    "title": "Verordnung über die selbständigen Anteilrechte und das Alpbuch",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "914-45",
-   "path": "914-45",
+   "path": "9/914-45",
    "id": "nGS 46–98",
    "eli": null,
    "title": "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalterinnen und Grundbuchverwalter",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "941-13",
-   "path": "941-13",
+   "path": "9/941-13",
    "id": "nGS 44–93",
    "eli": null,
    "title": "Verordnung über die Entschädigung der Richterinnen und Richter ohne feste Anstellung sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung)",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "941-22",
-   "path": "941-22",
+   "path": "9/941-22",
    "id": "nGS 26–115",
    "eli": null,
    "title": "Reglement über die Organisation und den Geschäftsgang des Verwaltungsgerichtes",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "941-30",
-   "path": "941-30",
+   "path": "9/941-30",
    "id": "nGS 2017-031",
    "eli": null,
    "title": "Reglement der Konferenz der Gerichte",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "941-112",
-   "path": "941-112",
+   "path": "9/941-112",
    "id": "nGS 44–91",
    "eli": null,
    "title": "Verordnung über die Schlichtungsbehörden",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "941-113",
-   "path": "941-113",
+   "path": "9/941-113",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation der Verwaltungsrekurskommission",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "941-114",
-   "path": "941-114",
+   "path": "9/941-114",
    "id": "nGS 46–45",
    "eli": null,
    "title": "Reglement über Organisation und Geschäftsgang des Versicherungsgerichtes",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "941-223",
-   "path": "941-223",
+   "path": "9/941-223",
    "id": "nGS 22–53",
    "eli": null,
    "title": "Reglement über den Geschäftsgang der Verwaltungsrekurskommission",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "951-11-rekv",
-   "path": "951-11-rekv",
+   "path": "9/951-11-rekv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bearbeitung von Rekursverfahren vor den Departementen",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "951-12",
-   "path": "951-12",
+   "path": "9/951-12",
    "id": "nGS 2023-043",
    "eli": null,
    "title": "Verordnung über den elektronischen Verkehr in Verfahren vor dem Migrationsamt",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "962-11-stpv",
-   "path": "962-11-stpv",
+   "path": "9/962-11-stpv",
    "id": null,
    "eli": null,
    "title": "Strafprozessverordnung",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "962-12",
-   "path": "962-12",
+   "path": "9/962-12",
    "id": "nGS 2026-014",
    "eli": null,
    "title": "Verordnung über die elektronische Überwachung",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "962-13",
-   "path": "962-13",
+   "path": "9/962-13",
    "id": "nGS 46–47",
    "eli": null,
    "title": "Verordnung über das Zwangsmassnahmengericht",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "962-14",
-   "path": "962-14",
+   "path": "9/962-14",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gefängnisse und Vollzugsanstalten",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "962-17",
-   "path": "962-17",
+   "path": "9/962-17",
    "id": "nGS 42–146",
    "eli": null,
    "title": "Verordnung über die Bewährungshilfe",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "963-74",
-   "path": "963-74",
+   "path": "9/963-74",
    "id": "nGS 46–48",
    "eli": null,
    "title": "Reglement über das Register der Notarinnen und Notare",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "113-11",
-   "path": "113-11",
+   "path": "1/113-11",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über das Kantonswappen",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "115-1",
-   "path": "115-1",
+   "path": "1/115-1",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Ständen St.Gallen und Zürich betreffend die Festsetzung der Staatsgrenze auf dem Zürichsee bei Rapperswil",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "115-2",
-   "path": "115-2",
+   "path": "1/115-2",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Ständen St.Gallen, Zürich und Schwyz betreffend die Festsetzung des Knotenpunktes, in welchem die Staatsgrenzen derselben auf dem Zürichsee bei Rapperswil zusammenlaufen",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "115-3",
-   "path": "115-3",
+   "path": "1/115-3",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Ständen St.Gallen und Schwyz betreffend die Festsetzung der Staatsgrenze auf dem Zürichsee",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "131-12",
-   "path": "131-12",
+   "path": "1/131-12",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "141-2",
-   "path": "141-2",
+   "path": "1/141-2",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung der Regierung",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "141-31",
-   "path": "141-31",
+   "path": "1/141-31",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über die Übertragung von Befugnissen des Regierungsrates auf die Departemente",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "143-21",
-   "path": "143-21",
+   "path": "1/143-21",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Besoldungsverordnung für Magistratspersonen",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "143-73",
-   "path": "143-73",
+   "path": "1/143-73",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Koordinationsabzug der Versicherungskasse für das Staatspersonal",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "143-74",
-   "path": "143-74",
+   "path": "1/143-74",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Jahresbeitrag an die Risikoversicherung der Versicherungskasse für das Staatspersonal",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "143-75",
-   "path": "143-75",
+   "path": "1/143-75",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Verzinsung der Sparguthaben in der Sparversicherung der Versicherungskasse für das Staatspersonal",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "147-12",
-   "path": "147-12",
+   "path": "1/147-12",
    "id": null,
    "eli": null,
    "title": "Gebührentarif des Staatsarchivs",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "147-91",
-   "path": "147-91",
+   "path": "1/147-91",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau des neuen Staatsarchivs des Kantons St.Gallen am Standort Waldau in St.Gallen und über einen Kantonsbeitrag an den Ersatz des Studienzentrums Waldau der Ost – Ostschweizer Fachhochschule",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "151-309",
-   "path": "151-309",
+   "path": "1/151-309",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Oberhelfenschwil, Neckertal und Hemberg zur Gemeinde Neckertal",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "153-51",
-   "path": "153-51",
+   "path": "1/153-51",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Fuchsacker",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "153-52",
-   "path": "153-52",
+   "path": "1/153-52",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Landscheidi-Sönderli-Hofstetten",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "153-53",
-   "path": "153-53",
+   "path": "1/153-53",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Hinter der Rötelbachbrücke",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "153-54",
-   "path": "153-54",
+   "path": "1/153-54",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Gägelhof-Bergli",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "153-55",
-   "path": "153-55",
+   "path": "1/153-55",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Schurtanne-Chräloch-Töbeli",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "153-56",
-   "path": "153-56",
+   "path": "1/153-56",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Frauenholzstrasse",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "153-57",
-   "path": "153-57",
+   "path": "1/153-57",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Reute-Hof-Strick",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "173-1",
-   "path": "173-1",
+   "path": "1/173-1",
    "id": null,
    "eli": null,
    "title": "Übereinkunft des Katholischen Grossratskollegiums mit dem Heiligen Stuhle über Reorganisation des Bistums St.Gallen",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "173-5",
-   "path": "173-5",
+   "path": "1/173-5",
    "id": null,
    "eli": null,
    "title": "Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "174-1",
-   "path": "174-1",
+   "path": "1/174-1",
    "id": null,
    "eli": null,
    "title": "Gemeindeordnung der Christkatholischen Kirchgemeinde St.Gallen",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "175-1",
-   "path": "175-1",
+   "path": "1/175-1",
    "id": null,
    "eli": null,
    "title": "Verfassung der evangelisch-reformierten Kirche des Kantons St.Gallen",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "211-3",
-   "path": "211-3",
+   "path": "2/211-3",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "211-4",
-   "path": "211-4",
+   "path": "2/211-4",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "211-6",
-   "path": "211-6",
+   "path": "2/211-6",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "211-31",
-   "path": "211-31",
+   "path": "2/211-31",
    "id": null,
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "211-40",
-   "path": "211-40",
+   "path": "2/211-40",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "211-41",
-   "path": "211-41",
+   "path": "2/211-41",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "211-53",
-   "path": "211-53",
+   "path": "2/211-53",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "211-61",
-   "path": "211-61",
+   "path": "2/211-61",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "211-73",
-   "path": "211-73",
+   "path": "2/211-73",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über einen Sonderkredit für die IT-Bildungsoffensive",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "211-81",
-   "path": "211-81",
+   "path": "2/211-81",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen)",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "211-83",
-   "path": "211-83",
+   "path": "2/211-83",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "211-530",
-   "path": "211-530",
+   "path": "2/211-530",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "211-531",
-   "path": "211-531",
+   "path": "2/211-531",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "213-131",
-   "path": "213-131",
+   "path": "2/213-131",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Schulzahnpflegetarif",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "213-351-5",
-   "path": "213-351-5",
+   "path": "2/213-351-5",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "213-351-6",
-   "path": "213-351-6",
+   "path": "2/213-351-6",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "213-351-8",
-   "path": "213-351-8",
+   "path": "2/213-351-8",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die Primarschulverhältnisse von Schönengrund und St.Peterzell",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "213-352-2",
-   "path": "213-352-2",
+   "path": "2/213-352-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Musikschule Appenzeller Vorderland",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "213-352-3",
-   "path": "213-352-3",
+   "path": "2/213-352-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Führung von Sonderklassen in der Region Mittelrheintal",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "213-352-4",
-   "path": "213-352-4",
+   "path": "2/213-352-4",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Sekundar- und Realschulverhältnisse von Schönengrund",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "213-352-6",
-   "path": "213-352-6",
+   "path": "2/213-352-6",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St.Gallen zum Kanton Thurgau",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "213-352-7",
-   "path": "213-352-7",
+   "path": "2/213-352-7",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Volksschulverhältnisse des Weilers Kapf (Gemeinde Oberegg AI)",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "213-352-8",
-   "path": "213-352-8",
+   "path": "2/213-352-8",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Schulbesuch der Kinder aus dem Raum Kubel (Gemeinde Stein A.Rh.) in der Stadt St.Gallen",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "213-513",
-   "path": "213-513",
+   "path": "2/213-513",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2026",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "215-15",
-   "path": "215-15",
+   "path": "2/215-15",
    "id": null,
    "eli": null,
    "title": "Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "215-65",
-   "path": "215-65",
+   "path": "2/215-65",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "215-180",
-   "path": "215-180",
+   "path": "2/215-180",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "215-351",
-   "path": "215-351",
+   "path": "2/215-351",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Fürstentum Liechtenstein und dem Kanton St.Gallen über den Besuch der Kantonsschule Sargans durch Schüler aus dem Fürstentum Liechtenstein",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "215-352",
-   "path": "215-352",
+   "path": "2/215-352",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Besuch der Kantonsschule Ausserschwyz durch Schülerinnen und Schüler aus dem Kanton St.Gallen",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "215-353",
-   "path": "215-353",
+   "path": "2/215-353",
    "id": null,
    "eli": null,
    "title": "Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "215-354",
-   "path": "215-354",
+   "path": "2/215-354",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "215-355",
-   "path": "215-355",
+   "path": "2/215-355",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über die gegenseitige Aufnahme von Mittelschülerinnen und Mittelschülern",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "215-395-5",
-   "path": "215-395-5",
+   "path": "2/215-395-5",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erstellung des «Campus Wattwil» (Ersatzneubau Kantonsschule Wattwil sowie Erneuerung und Erweiterung Berufs- und Weiterbildungszentrum Toggenburg)",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "216-13",
-   "path": "216-13",
+   "path": "2/216-13",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Pädagogischen Hochschule St.Gallen",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "216-14",
-   "path": "216-14",
+   "path": "2/216-14",
    "id": null,
    "eli": null,
    "title": "Studienordnung der Pädagogischen Hochschule St.Gallen",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "216-15",
-   "path": "216-15",
+   "path": "2/216-15",
    "id": null,
    "eli": null,
    "title": "Statut der Pädagogischen Hochschule St.Gallen",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "217-8",
-   "path": "217-8",
+   "path": "2/217-8",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "217-15",
-   "path": "217-15",
+   "path": "2/217-15",
    "id": null,
    "eli": null,
    "title": "Universitätsstatut",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "217-17",
-   "path": "217-17",
+   "path": "2/217-17",
    "id": null,
    "eli": null,
    "title": "Habilitationsordnung der Universität St.Gallen",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "217-26",
-   "path": "217-26",
+   "path": "2/217-26",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erstellung des Campus Platztor der Universität St.Gallen",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "217-43",
-   "path": "217-43",
+   "path": "2/217-43",
    "id": null,
    "eli": null,
    "title": "Gebührenordnung der Universität St.Gallen",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "217-80",
-   "path": "217-80",
+   "path": "2/217-80",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "217-81",
-   "path": "217-81",
+   "path": "2/217-81",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV)",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "217-92",
-   "path": "217-92",
+   "path": "2/217-92",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "217-920",
-   "path": "217-920",
+   "path": "2/217-920",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "217-921",
-   "path": "217-921",
+   "path": "2/217-921",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat)",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "218-2",
-   "path": "218-2",
+   "path": "2/218-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Vereinbarung über die Ost – Ostschweizer Fachhochschule",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "218-20",
-   "path": "218-20",
+   "path": "2/218-20",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Vereinbarung über die Ost – Ostschweizer Fachhochschule",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "218-21",
-   "path": "218-21",
+   "path": "2/218-21",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Ost – Ostschweizer Fachhochschule",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "218-311",
-   "path": "218-311",
+   "path": "2/218-311",
    "id": null,
    "eli": null,
    "title": "Hochschulstatut",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "230-3",
-   "path": "230-3",
+   "path": "2/230-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung)",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "230-30",
-   "path": "230-30",
+   "path": "2/230-30",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung)",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "230-31",
-   "path": "230-31",
+   "path": "2/230-31",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung)",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "230-322",
-   "path": "230-322",
+   "path": "2/230-322",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "230-325",
-   "path": "230-325",
+   "path": "2/230-325",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "230-326",
-   "path": "230-326",
+   "path": "2/230-326",
    "id": null,
    "eli": null,
    "title": "Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement)",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "230-327",
-   "path": "230-327",
+   "path": "2/230-327",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "230-328",
-   "path": "230-328",
+   "path": "2/230-328",
    "id": null,
    "eli": null,
    "title": "Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "230-329",
-   "path": "230-329",
+   "path": "2/230-329",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "230-331",
-   "path": "230-331",
+   "path": "2/230-331",
    "id": null,
    "eli": null,
    "title": "Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "230-332",
-   "path": "230-332",
+   "path": "2/230-332",
    "id": null,
    "eli": null,
    "title": "Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "230-333",
-   "path": "230-333",
+   "path": "2/230-333",
    "id": null,
    "eli": null,
    "title": "Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "230-334",
-   "path": "230-334",
+   "path": "2/230-334",
    "id": null,
    "eli": null,
    "title": "Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "231-12",
-   "path": "231-12",
+   "path": "2/231-12",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Berufsbildung",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "231-13",
-   "path": "231-13",
+   "path": "2/231-13",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Organisation der Lehrabschlussprüfungen durch den Kantonal St.Gallischen Gewerbeverband",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "231-81",
-   "path": "231-81",
+   "path": "2/231-81",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "231-810",
-   "path": "231-810",
+   "path": "2/231-810",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "231-811",
-   "path": "231-811",
+   "path": "2/231-811",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "232-4",
-   "path": "232-4",
+   "path": "2/232-4",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Besuch von Berufsfachschulen im Kanton St.Gallen durch Lernende aus dem Fürstentum Liechtenstein",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "232-927",
-   "path": "232-927",
+   "path": "2/232-927",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gesamterneuerung des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen, Standort Demutstrasse",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "232-928",
-   "path": "232-928",
+   "path": "2/232-928",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Neubau des Berufs- und Weiterbildungszentrums Rapperswil-Jona am Standort «Südquartier» in Rapperswil",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "234-03",
-   "path": "234-03",
+   "path": "2/234-03",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Fachhochschulvereinbarung (FHV) ab 2005",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "234-031",
-   "path": "234-031",
+   "path": "2/234-031",
    "id": null,
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung (FHV) ab 2005",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "234-111-1",
-   "path": "234-111-1",
+   "path": "2/234-111-1",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Vereinbarung zur Aufhebung der «Vereinbarung über die Hochschule für Technik Buchs»",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "234-111-10",
-   "path": "234-111-10",
+   "path": "2/234-111-10",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Vereinbarung zur Aufhebung der «Vereinbarung über die Hochschule für Technik Buchs»",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "234-111-11",
-   "path": "234-111-11",
+   "path": "2/234-111-11",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zur Aufhebung der «Vereinbarung über die Hochschule für Technik Buchs»",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "236-1",
-   "path": "236-1",
+   "path": "2/236-1",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Berufsberatungskreise",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "271-3",
-   "path": "271-3",
+   "path": "2/271-3",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend das Eigentum und die Verwaltung des Stiftsarchives St.Gallen",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "271-45",
-   "path": "271-45",
+   "path": "2/271-45",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über Erneuerung und Umbau des Theaters St.Gallen",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "271-46",
-   "path": "271-46",
+   "path": "2/271-46",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau des Klanghauses Toggenburg",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "273-06",
-   "path": "273-06",
+   "path": "2/273-06",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Kantonsbeitrag an die dritte Bauetappe des Hofs zu Wil",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "273-07",
-   "path": "273-07",
+   "path": "2/273-07",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Kantonsbeitrag an die Erneuerung und den Umbau des Textilmuseums St.Gallen",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "277-3",
-   "path": "277-3",
+   "path": "2/277-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Schutz und die Pflege des Weltkulturerbes Stiftsbezirk St.Gallen",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "311-3",
-   "path": "311-3",
+   "path": "3/311-3",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für das Gesundheitsrecht",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "311-13",
-   "path": "311-13",
+   "path": "3/311-13",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz (EKOS)",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "312-31",
-   "path": "312-31",
+   "path": "3/312-31",
    "id": null,
    "eli": null,
    "title": "Reglement für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "312-71",
-   "path": "312-71",
+   "path": "3/312-71",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Kanton St.Gallen, vertreten durch das Gesundheitsdepartement, und der Stadt St.Gallen, vertreten durch die Schulverwaltung, betreffend Führung der Vorschule für Berufe des Gesundheitswesens",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "312-72",
-   "path": "312-72",
+   "path": "3/312-72",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Ausbildung von Schülern aus dem Fürstentum Liechtenstein an staatlichen st.gallischen Schulen der Gesundheitspflege",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "312-90",
-   "path": "312-90",
+   "path": "3/312-90",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Vereinbarung über die Schule für Gesundheits- und Krankenpflege Stephanshorn und die Schule für technische Operationsassistenten in St.Gallen",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "312-91",
-   "path": "312-91",
+   "path": "3/312-91",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Schule für Gesundheits- und Krankenpflege Stephanshorn und die Schule für technische Operationsassistenten in St.Gallen",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "312-310",
-   "path": "312-310",
+   "path": "3/312-310",
    "id": null,
    "eli": null,
    "title": "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "315-111",
-   "path": "315-111",
+   "path": "3/315-111",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Aufwandpunktwert nach der Verordnung über die Lebensmittelkontrolle",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "320-20",
-   "path": "320-20",
+   "path": "3/320-20",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Schaffung von Spitalverbunden",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "320-30",
-   "path": "320-30",
+   "path": "3/320-30",
    "id": null,
    "eli": null,
    "title": "Statut des Spitalverbundes",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "320-33",
-   "path": "320-33",
+   "path": "3/320-33",
    "id": null,
    "eli": null,
    "title": "Taxordnung des Spitalverbundes «HOCH»",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "320-50",
-   "path": "320-50",
+   "path": "3/320-50",
    "id": null,
    "eli": null,
    "title": "Statut des Psychiatrieverbundes",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "320-51",
-   "path": "320-51",
+   "path": "3/320-51",
    "id": null,
    "eli": null,
    "title": "Taxordnung des Psychiatrieverbundes",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "320-201",
-   "path": "320-201",
+   "path": "3/320-201",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Übertragung der Spitalimmobilien",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "320-203",
-   "path": "320-203",
+   "path": "3/320-203",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gewährung von Beiträgen für die Notfallversorgung",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "320-204",
-   "path": "320-204",
+   "path": "3/320-204",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Ausgleich von Ertragsausfällen der Spitäler und Kliniken aufgrund der COVID-19-Pandemie",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "320-220",
-   "path": "320-220",
+   "path": "3/320-220",
    "id": null,
    "eli": null,
    "title": "Statut des Zentrums für Labormedizin",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "321-916-3",
-   "path": "321-916-3",
+   "path": "3/321-916-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Neubau der Häuser 07A/07B des Kantonsspitals St.Gallen",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "321-916-4",
-   "path": "321-916-4",
+   "path": "3/321-916-4",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erweiterung und Erneuerung des Hauses 02 am Kantonsspital St.Gallen",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "321-916-41",
-   "path": "321-916-41",
+   "path": "3/321-916-41",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Umsetzung der Erweiterung und Erneuerung des Hauses 02 am Kantonsspital St.Gallen nach Übertragung der Spitalimmobilien",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "321-951-3",
-   "path": "321-951-3",
+   "path": "3/321-951-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "321-951-4",
-   "path": "321-951-4",
+   "path": "3/321-951-4",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Darlehensgewährung an die Spitalregion Rheintal Werdenberg Sarganserland für verschiedene Bauvorhaben am Standort Grabs",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "321-961-2",
-   "path": "321-961-2",
+   "path": "3/321-961-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth (2. Etappe)",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "321-971-3",
-   "path": "321-971-3",
+   "path": "3/321-971-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über eine Übergangsfinanzierung für die Spitalregion Fürstenland Toggenburg",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "322-51",
-   "path": "322-51",
+   "path": "3/322-51",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum Liechtenstein in den st.gallischen Heil- und Pflegeanstalten St.Pirminsberg und Wil",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "322-918",
-   "path": "322-918",
+   "path": "3/322-918",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Errichtung einer Forensikstation auf dem Areal der Psychiatrischen Klinik Wil",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "325-21",
-   "path": "325-21",
+   "path": "3/325-21",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "325-41",
-   "path": "325-41",
+   "path": "3/325-41",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Tagesklinik für psychisch kranke Erwachsene",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "325-211",
-   "path": "325-211",
+   "path": "3/325-211",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "325-921",
-   "path": "325-921",
+   "path": "3/325-921",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gewährung eines Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "325-921-0",
-   "path": "325-921-0",
+   "path": "3/325-921-0",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gewährung eines zusätzlichen Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "325-922",
-   "path": "325-922",
+   "path": "3/325-922",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Kantonsbeitrag und die Gewährung eines Darlehens an die Sanierung und Erweiterung der Geriatrischen Klinik St.Gallen",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "325-924",
-   "path": "325-924",
+   "path": "3/325-924",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über Beiträge zur Sicherstellung der kinder- und jugendpsychiatrischen Notfallversorgung im Kanton St.Gallen",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "326-31",
-   "path": "326-31",
+   "path": "3/326-31",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die hochspezialisierte Medizin",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "326-310",
-   "path": "326-310",
+   "path": "3/326-310",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die hochspezialisierte Medizin",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "326-311",
-   "path": "326-311",
+   "path": "3/326-311",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "331-41",
-   "path": "331-41",
+   "path": "3/331-41",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Spitalliste Akutsomatik",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "331-42",
-   "path": "331-42",
+   "path": "3/331-42",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Spitalliste Psychiatrie",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "331-43",
-   "path": "331-43",
+   "path": "3/331-43",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Spitalliste Rehabilitation",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "331-441",
-   "path": "331-441",
+   "path": "3/331-441",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Behandlung von akutsomatischen Patientinnen und Patienten in Einrichtungen der Rehabilitation",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "331-538",
-   "path": "331-538",
+   "path": "3/331-538",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Prämienverbilligung 2026 für Personen im Kanton St.Gallen",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "331-538-1",
-   "path": "331-538-1",
+   "path": "3/331-538-1",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Prämienverbilligung 2026 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat, in Island, Norwegen und im Vereinigten Königreich",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "350-2",
-   "path": "350-2",
+   "path": "3/350-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Berufsberatung in der Invalidenversicherung",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "351-13",
-   "path": "351-13",
+   "path": "3/351-13",
    "id": null,
    "eli": null,
    "title": "Beschluss über die Verwaltungskostenbeiträge in der AHV",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "353-91",
-   "path": "353-91",
+   "path": "3/353-91",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Staatsbeitrag an den Bau des Behindertenwohnheims Dörfli in Rorschach",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "353-92",
-   "path": "353-92",
+   "path": "3/353-92",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Staatsbeiträge an das Wohn- und Beschäftigungsheim «Jung-Rhy» in Altstätten",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "355-2",
-   "path": "355-2",
+   "path": "3/355-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "355-20",
-   "path": "355-20",
+   "path": "3/355-20",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "355-21",
-   "path": "355-21",
+   "path": "3/355-21",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "355-211",
-   "path": "355-211",
+   "path": "3/355-211",
    "id": null,
    "eli": null,
    "title": "Gebührenreglement",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "371-151",
-   "path": "371-151",
+   "path": "3/371-151",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über die Beiträge der Arbeitgeber an die kantonale Familienausgleichskasse",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "381-3",
-   "path": "381-3",
+   "path": "3/381-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "381-30",
-   "path": "381-30",
+   "path": "3/381-30",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "381-31",
-   "path": "381-31",
+   "path": "3/381-31",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen IVSE",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "381-42",
-   "path": "381-42",
+   "path": "3/381-42",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "381-181",
-   "path": "381-181",
+   "path": "3/381-181",
    "id": null,
    "eli": null,
    "title": "Beschluss über die Pflegeheimliste",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "421-31",
-   "path": "421-31",
+   "path": "4/421-31",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Sicherheitsverbund Region Wil",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "451-2",
-   "path": "451-2",
+   "path": "4/451-2",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "451-5",
-   "path": "451-5",
+   "path": "4/451-5",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "451-6",
-   "path": "451-6",
+   "path": "4/451-6",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "451-17",
-   "path": "451-17",
+   "path": "4/451-17",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "451-19",
-   "path": "451-19",
+   "path": "4/451-19",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL)",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "451-21",
-   "path": "451-21",
+   "path": "4/451-21",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "451-41",
-   "path": "451-41",
+   "path": "4/451-41",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über Umbau und Erweiterung der Liegenschaft Bronschhoferstrasse 69 in Wil für die Polizeistation Wil",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "451-43",
-   "path": "451-43",
+   "path": "4/451-43",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Um- und Ergänzungsbau an der Mingerstrasse 2 in St.Gallen für die Zusammenführung der Standorte der Sicherheitspolizei",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "451-44",
-   "path": "451-44",
+   "path": "4/451-44",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über Mietkosten für die Kantonspolizei St.Gallen im Interventionszentrum des Bundes für den Zoll Ost in St.Margrethen",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "451-50",
-   "path": "451-50",
+   "path": "4/451-50",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "451-51",
-   "path": "451-51",
+   "path": "4/451-51",
    "id": null,
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "451-60",
-   "path": "451-60",
+   "path": "4/451-60",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "451-61",
-   "path": "451-61",
+   "path": "4/451-61",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "455-2",
-   "path": "455-2",
+   "path": "4/455-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "455-3",
-   "path": "455-3",
+   "path": "4/455-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "455-20",
-   "path": "455-20",
+   "path": "4/455-20",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "455-21",
-   "path": "455-21",
+   "path": "4/455-21",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)",
@@ -11069,7 +11069,7 @@
   },
   {
    "slug": "455-30",
-   "path": "455-30",
+   "path": "4/455-30",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)",
@@ -11090,7 +11090,7 @@
   },
   {
    "slug": "455-31",
-   "path": "455-31",
+   "path": "4/455-31",
    "id": null,
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat (GSK)",
@@ -11111,7 +11111,7 @@
   },
   {
    "slug": "513-1",
-   "path": "513-1",
+   "path": "5/513-1",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmerinnen und Arbeitnehmer",
@@ -11132,7 +11132,7 @@
   },
   {
    "slug": "513-2",
-   "path": "513-2",
+   "path": "5/513-2",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmende",
@@ -11153,7 +11153,7 @@
   },
   {
    "slug": "514-21",
-   "path": "514-21",
+   "path": "5/514-21",
    "id": null,
    "eli": null,
    "title": "Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004",
@@ -11174,7 +11174,7 @@
   },
   {
    "slug": "514-211",
-   "path": "514-211",
+   "path": "5/514-211",
    "id": null,
    "eli": null,
    "title": "Gesamtarbeitsvertrag für die Tankstellen-Shops des Kantons St.Gallen",
@@ -11195,7 +11195,7 @@
   },
   {
    "slug": "551-12",
-   "path": "551-12",
+   "path": "5/551-12",
    "id": null,
    "eli": null,
    "title": "Spesentarif für Eicharbeiten ausserhalb des Eichamtes",
@@ -11216,7 +11216,7 @@
   },
   {
    "slug": "552-53",
-   "path": "552-53",
+   "path": "5/552-53",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH)",
@@ -11237,7 +11237,7 @@
   },
   {
    "slug": "552-531",
-   "path": "552-531",
+   "path": "5/552-531",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -11258,7 +11258,7 @@
   },
   {
    "slug": "553-151",
-   "path": "553-151",
+   "path": "5/553-151",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung von Fähigkeitsausweisen für Wirte",
@@ -11279,7 +11279,7 @@
   },
   {
    "slug": "553-152",
-   "path": "553-152",
+   "path": "5/553-152",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Wallis über die Anerkennung von Fähigkeitsausweisen für Wirte",
@@ -11300,7 +11300,7 @@
   },
   {
    "slug": "553-153",
-   "path": "553-153",
+   "path": "5/553-153",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Fürstentum Liechtenstein über die Anerkennung von Fähigkeitsausweisen für Wirte",
@@ -11321,7 +11321,7 @@
   },
   {
    "slug": "553-154",
-   "path": "553-154",
+   "path": "5/553-154",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Schwyz über die Anerkennung von Fähigkeitsausweisen für Wirte",
@@ -11342,7 +11342,7 @@
   },
   {
    "slug": "553-155",
-   "path": "553-155",
+   "path": "5/553-155",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Tessin über die Anerkennung von Fähigkeitsausweisen für Wirte",
@@ -11363,7 +11363,7 @@
   },
   {
    "slug": "553-156",
-   "path": "553-156",
+   "path": "5/553-156",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Appenzell A.Rh. über die Anerkennung von gastgewerblichen Fähigkeitsausweisen",
@@ -11384,7 +11384,7 @@
   },
   {
    "slug": "571-12",
-   "path": "571-12",
+   "path": "5/571-12",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Festlegung des Zinssatzes für ergänzende Kredite infolge des Coronavirus",
@@ -11405,7 +11405,7 @@
   },
   {
    "slug": "571-31",
-   "path": "571-31",
+   "path": "5/571-31",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Festlegung des Zinssatzes für Kredite nach dem Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie",
@@ -11426,7 +11426,7 @@
   },
   {
    "slug": "573-2",
-   "path": "573-2",
+   "path": "5/573-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027",
@@ -11447,7 +11447,7 @@
   },
   {
    "slug": "573-4",
-   "path": "573-4",
+   "path": "5/573-4",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Verkauf der Grundstücke WILWEST und die Kompensation von Fruchtfolgeflächen im Kanton St.Gallen",
@@ -11468,7 +11468,7 @@
   },
   {
    "slug": "577-3",
-   "path": "577-3",
+   "path": "5/577-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Vereinbarung über das Forschungs- und Innovationszentrum Rheintal",
@@ -11489,7 +11489,7 @@
   },
   {
    "slug": "577-4",
-   "path": "577-4",
+   "path": "5/577-4",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Sonderkredit zur Beteiligung an der Innovationspark AG und zur Gewährung von Betriebsbeiträgen",
@@ -11510,7 +11510,7 @@
   },
   {
    "slug": "577-5",
-   "path": "577-5",
+   "path": "5/577-5",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Sonderkredit zur Errichtung einer gemeinsamen ETH-Professur zu «Biosensing and Monitoring for Pre- and Rehabilitation» in St.Gallen",
@@ -11531,7 +11531,7 @@
   },
   {
    "slug": "577-6",
-   "path": "577-6",
+   "path": "5/577-6",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Sonderkredite für die Erneuerung und den Ausbau sowie für den Betrieb des Reinraums am Campus Buchs",
@@ -11552,7 +11552,7 @@
   },
   {
    "slug": "577-30",
-   "path": "577-30",
+   "path": "5/577-30",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Vereinbarung über das Forschungs- und Innovationszentrum Rheintal",
@@ -11573,7 +11573,7 @@
   },
   {
    "slug": "577-31",
-   "path": "577-31",
+   "path": "5/577-31",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über das Forschungs- und Innovationszentrum Rheintal",
@@ -11594,7 +11594,7 @@
   },
   {
    "slug": "611-14",
-   "path": "611-14",
+   "path": "6/611-14",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über einen Sonderkredit für die Überdeckung der Stadtautobahn in St.Gallen (Erweiterung Olma Messen St.Gallen)",
@@ -11615,7 +11615,7 @@
   },
   {
    "slug": "611-17",
-   "path": "611-17",
+   "path": "6/611-17",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über einen Sonderkredit für Beiträge im Zusammenhang mit Belastungen durch per- und polyfluorierte Alkylverbindungen (PFAS) für die Jahre 2025 bis 2028",
@@ -11636,7 +11636,7 @@
   },
   {
    "slug": "611-211",
-   "path": "611-211",
+   "path": "6/611-211",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Aufnahme von Schülern in die landwirtschaftlichen Schulen Sennwald und Flawil",
@@ -11657,7 +11657,7 @@
   },
   {
    "slug": "611-217",
-   "path": "611-217",
+   "path": "6/611-217",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Besuch der landwirtschaftlichen Schulen Sennwald und Flawil durch Schüler aus dem Fürstentum Liechtenstein",
@@ -11678,7 +11678,7 @@
   },
   {
    "slug": "633-4",
-   "path": "633-4",
+   "path": "6/633-4",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen",
@@ -11699,7 +11699,7 @@
   },
   {
    "slug": "633-32",
-   "path": "633-32",
+   "path": "6/633-32",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Bau- und Baumschlagsverbot im Meliorationsgebiet Rheintal",
@@ -11720,7 +11720,7 @@
   },
   {
    "slug": "633-33",
-   "path": "633-33",
+   "path": "6/633-33",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Torfausbeutung im Meliorationsgebiet der Rheinebene",
@@ -11741,7 +11741,7 @@
   },
   {
    "slug": "633-40",
-   "path": "633-40",
+   "path": "6/633-40",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zum Nachtrag zur Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen",
@@ -11762,7 +11762,7 @@
   },
   {
    "slug": "633-41",
-   "path": "633-41",
+   "path": "6/633-41",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen",
@@ -11783,7 +11783,7 @@
   },
   {
    "slug": "633-81",
-   "path": "633-81",
+   "path": "6/633-81",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Strassenkorporation «Suruggen-Flecken-Kellersegg»",
@@ -11804,7 +11804,7 @@
   },
   {
    "slug": "633-82",
-   "path": "633-82",
+   "path": "6/633-82",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Birt-Strassen-Korporation",
@@ -11825,7 +11825,7 @@
   },
   {
    "slug": "633-401",
-   "path": "633-401",
+   "path": "6/633-401",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zum Nachtrag zur Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen",
@@ -11846,7 +11846,7 @@
   },
   {
    "slug": "633-410",
-   "path": "633-410",
+   "path": "6/633-410",
    "id": null,
    "eli": null,
    "title": "Reglement der Linthebene-Melioration",
@@ -11867,7 +11867,7 @@
   },
   {
    "slug": "641-33",
-   "path": "641-33",
+   "path": "6/641-33",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kautionen im Viehhandel",
@@ -11888,7 +11888,7 @@
   },
   {
    "slug": "643-101",
-   "path": "643-101",
+   "path": "6/643-101",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die jährlichen Beiträge der Nutztierhaltenden in die Tierseuchenkasse",
@@ -11909,7 +11909,7 @@
   },
   {
    "slug": "651-3",
-   "path": "651-3",
+   "path": "6/651-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
@@ -11930,7 +11930,7 @@
   },
   {
    "slug": "671-511",
-   "path": "671-511",
+   "path": "6/671-511",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über das Naturschutzgebiet Thurau bei Wil",
@@ -11951,7 +11951,7 @@
   },
   {
    "slug": "671-512",
-   "path": "671-512",
+   "path": "6/671-512",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in Altstätten",
@@ -11972,7 +11972,7 @@
   },
   {
    "slug": "671-513",
-   "path": "671-513",
+   "path": "6/671-513",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg",
@@ -11993,7 +11993,7 @@
   },
   {
    "slug": "671-514",
-   "path": "671-514",
+   "path": "6/671-514",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über das Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell",
@@ -12014,7 +12014,7 @@
   },
   {
    "slug": "672-63",
-   "path": "672-63",
+   "path": "6/672-63",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über regionale Sammelstellen für Kleinmengen von Sonder- und Giftabfällen aus Publikumsprodukten des Kleinverkaufs",
@@ -12035,7 +12035,7 @@
   },
   {
    "slug": "672-115",
-   "path": "672-115",
+   "path": "6/672-115",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Bereich Schalldämmung von Gebäuden",
@@ -12056,7 +12056,7 @@
   },
   {
    "slug": "711-52",
-   "path": "711-52",
+   "path": "7/711-52",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Glarus und St.Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Bilten bis zum Anschlusswerk Doggen",
@@ -12077,7 +12077,7 @@
   },
   {
    "slug": "711-53",
-   "path": "711-53",
+   "path": "7/711-53",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Schwyz–St.Gallen beim Wildbachkanal bis zum Autobahnkreuz Reichenburg",
@@ -12098,7 +12098,7 @@
   },
   {
    "slug": "711-55",
-   "path": "711-55",
+   "path": "7/711-55",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Schwyz über die Ausübung der Autobahnpolizei auf der im Kanton Schwyz liegenden Teilstrecke der N 3, Zubringer Schmerikon, zwischen der Verzweigung Doggen und der Kantonsgrenze St.Gallen–Schwyz",
@@ -12119,7 +12119,7 @@
   },
   {
    "slug": "711-74",
-   "path": "711-74",
+   "path": "7/711-74",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften über die Schwerverkehrsabgabe und die Nationalstrassenabgabe",
@@ -12140,7 +12140,7 @@
   },
   {
    "slug": "712-1",
-   "path": "712-1",
+   "path": "7/712-1",
    "id": null,
    "eli": null,
    "title": "Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte",
@@ -12161,7 +12161,7 @@
   },
   {
    "slug": "712-71",
-   "path": "712-71",
+   "path": "7/712-71",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Luftseilbahn Unterterzen-Flumserberg AG",
@@ -12182,7 +12182,7 @@
   },
   {
    "slug": "713-81",
-   "path": "713-81",
+   "path": "7/713-81",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die S-Bahn St.Gallen 2013",
@@ -12203,7 +12203,7 @@
   },
   {
    "slug": "713-82",
-   "path": "713-82",
+   "path": "7/713-82",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung der Durchmesserlinie Appenzell–St.Gallen–Trogen der Appenzeller Bahnen AG",
@@ -12224,7 +12224,7 @@
   },
   {
    "slug": "713-97",
-   "path": "713-97",
+   "path": "7/713-97",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG",
@@ -12245,7 +12245,7 @@
   },
   {
    "slug": "713-98",
-   "path": "713-98",
+   "path": "7/713-98",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2008",
@@ -12266,7 +12266,7 @@
   },
   {
    "slug": "713-99",
-   "path": "713-99",
+   "path": "7/713-99",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2009",
@@ -12287,7 +12287,7 @@
   },
   {
    "slug": "713-991",
-   "path": "713-991",
+   "path": "7/713-991",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2010",
@@ -12308,7 +12308,7 @@
   },
   {
    "slug": "713-992",
-   "path": "713-992",
+   "path": "7/713-992",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2011",
@@ -12329,7 +12329,7 @@
   },
   {
    "slug": "713-993",
-   "path": "713-993",
+   "path": "7/713-993",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2012",
@@ -12350,7 +12350,7 @@
   },
   {
    "slug": "713-994",
-   "path": "713-994",
+   "path": "7/713-994",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2013",
@@ -12371,7 +12371,7 @@
   },
   {
    "slug": "714-5",
-   "path": "714-5",
+   "path": "7/714-5",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee",
@@ -12392,7 +12392,7 @@
   },
   {
    "slug": "714-16",
-   "path": "714-16",
+   "path": "7/714-16",
    "id": null,
    "eli": null,
    "title": "Hafenordnung für den kantonalen Bodenseehafen in Rorschach",
@@ -12413,7 +12413,7 @@
   },
   {
    "slug": "714-51",
-   "path": "714-51",
+   "path": "7/714-51",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee",
@@ -12434,7 +12434,7 @@
   },
   {
    "slug": "718-1",
-   "path": "718-1",
+   "path": "7/718-1",
    "id": null,
    "eli": null,
    "title": "Verkehrsgebührentarif",
@@ -12455,7 +12455,7 @@
   },
   {
    "slug": "732-15",
-   "path": "732-15",
+   "path": "7/732-15",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Kantonsstrassenplan",
@@ -12476,7 +12476,7 @@
   },
   {
    "slug": "732-21",
-   "path": "732-21",
+   "path": "7/732-21",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze",
@@ -12497,7 +12497,7 @@
   },
   {
    "slug": "732-46",
-   "path": "732-46",
+   "path": "7/732-46",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe)",
@@ -12518,7 +12518,7 @@
   },
   {
    "slug": "732-47",
-   "path": "732-47",
+   "path": "7/732-47",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil",
@@ -12539,7 +12539,7 @@
   },
   {
    "slug": "732-51",
-   "path": "732-51",
+   "path": "7/732-51",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Ersatz der Brücke Luteren Ennetbühl der Kantonsstrasse Nr. 55 in Nesslau",
@@ -12560,7 +12560,7 @@
   },
   {
    "slug": "732-52",
-   "path": "732-52",
+   "path": "7/732-52",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau des Stützbauwerks Valurrank der Kantonsstrasse Nr. 76 in Bad Ragaz",
@@ -12581,7 +12581,7 @@
   },
   {
    "slug": "732-326",
-   "path": "732-326",
+   "path": "7/732-326",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke",
@@ -12602,7 +12602,7 @@
   },
   {
    "slug": "733-21",
-   "path": "733-21",
+   "path": "7/733-21",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Sonderkredit zur Erstellung von Fotovoltaikanlagen auf kantonalen Hochbauten",
@@ -12623,7 +12623,7 @@
   },
   {
    "slug": "734-33",
-   "path": "734-33",
+   "path": "7/734-33",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das Linthwerk",
@@ -12644,7 +12644,7 @@
   },
   {
    "slug": "734-331",
-   "path": "734-331",
+   "path": "7/734-331",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St.Gallen und Zürich über das Linthwerk",
@@ -12665,7 +12665,7 @@
   },
   {
    "slug": "736-51",
-   "path": "736-51",
+   "path": "7/736-51",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Land Baden-Württemberg",
@@ -12686,7 +12686,7 @@
   },
   {
    "slug": "736-52",
-   "path": "736-52",
+   "path": "7/736-52",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Schwyz",
@@ -12707,7 +12707,7 @@
   },
   {
    "slug": "736-53",
-   "path": "736-53",
+   "path": "7/736-53",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Zürich",
@@ -12728,7 +12728,7 @@
   },
   {
    "slug": "736-54",
-   "path": "736-54",
+   "path": "7/736-54",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Thurgau",
@@ -12749,7 +12749,7 @@
   },
   {
    "slug": "736-55",
-   "path": "736-55",
+   "path": "7/736-55",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Appenzell A.Rh.",
@@ -12770,7 +12770,7 @@
   },
   {
    "slug": "736-56",
-   "path": "736-56",
+   "path": "7/736-56",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Aargau",
@@ -12791,7 +12791,7 @@
   },
   {
    "slug": "736-57",
-   "path": "736-57",
+   "path": "7/736-57",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Zug",
@@ -12812,7 +12812,7 @@
   },
   {
    "slug": "736-58",
-   "path": "736-58",
+   "path": "7/736-58",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Basel-Stadt",
@@ -12833,7 +12833,7 @@
   },
   {
    "slug": "736-59",
-   "path": "736-59",
+   "path": "7/736-59",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Appenzell I.Rh.",
@@ -12854,7 +12854,7 @@
   },
   {
    "slug": "737-5",
-   "path": "737-5",
+   "path": "7/737-5",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues",
@@ -12875,7 +12875,7 @@
   },
   {
    "slug": "741-51",
-   "path": "741-51",
+   "path": "7/741-51",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung des Gebietes Mohren der Einwohnergemeinde Reute AR durch die Elektrizitätsversorgung der politischen Gemeinde Rebstein",
@@ -12896,7 +12896,7 @@
   },
   {
    "slug": "741-52",
-   "path": "741-52",
+   "path": "7/741-52",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Faulenschwendi-Oberreute-Spielberg des Bezirks Oberegg durch die Elektrizitätsversorgung der politischen Gemeinde Rebstein",
@@ -12917,7 +12917,7 @@
   },
   {
    "slug": "741-53",
-   "path": "741-53",
+   "path": "7/741-53",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Kapf, Honegg und Landmark des Bezirks Oberegg durch das Elektrizitätswerk der politischen Gemeinde Altstätten",
@@ -12938,7 +12938,7 @@
   },
   {
    "slug": "741-54",
-   "path": "741-54",
+   "path": "7/741-54",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Beldschwende und Tüfi der Einwohnergemeinde Schwellbrunn AR durch die Elektrokorporation Wald-St.Peterzell",
@@ -12959,7 +12959,7 @@
   },
   {
    "slug": "741-115",
-   "path": "741-115",
+   "path": "7/741-115",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
@@ -12980,7 +12980,7 @@
   },
   {
    "slug": "741-115-1",
-   "path": "741-115-1",
+   "path": "7/741-115-1",
    "id": null,
    "eli": null,
    "title": "Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
@@ -13001,7 +13001,7 @@
   },
   {
    "slug": "741-123",
-   "path": "741-123",
+   "path": "7/741-123",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Sonderkredit zur Finanzierung der Energieförderung in den Jahren 2024 bis 2030",
@@ -13022,7 +13022,7 @@
   },
   {
    "slug": "751-51",
-   "path": "751-51",
+   "path": "7/751-51",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd",
@@ -13043,7 +13043,7 @@
   },
   {
    "slug": "751-52",
-   "path": "751-52",
+   "path": "7/751-52",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone St.Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben",
@@ -13064,7 +13064,7 @@
   },
   {
    "slug": "751-53",
-   "path": "751-53",
+   "path": "7/751-53",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Betrieb der Wasserversorgung durch den Zweckverband Gruppenwasserversorgung Oberes Neckertal",
@@ -13085,7 +13085,7 @@
   },
   {
    "slug": "751-54",
-   "path": "751-54",
+   "path": "7/751-54",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über örtliche Korporationen im Grenzgebiet der Kantone St.Gallen und Thurgau",
@@ -13106,7 +13106,7 @@
   },
   {
    "slug": "751-55",
-   "path": "751-55",
+   "path": "7/751-55",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung des Gebietes Kapf des Bezirks Oberegg durch das Wasserwerk der politischen Gemeinde Altstätten",
@@ -13127,7 +13127,7 @@
   },
   {
    "slug": "751-56",
-   "path": "751-56",
+   "path": "7/751-56",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Biäsche, Escherau, Blumenriet, Klosterguet und Unterflechsen der Ortsgemeinde Mollis mit Trink-, Brauch- und Löschwasser durch die Wasserversorgung der politischen Gemeinde Weesen",
@@ -13148,7 +13148,7 @@
   },
   {
    "slug": "752-511",
-   "path": "752-511",
+   "path": "7/752-511",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die thurgauischen Ortsgemeinden Arbon und Frasnacht, die thurgauischen Munizipalgemeinden Horn, Roggwil und Egnach sowie die st.gallischen politischen Gemeinden Berg, Mörschwil, Steinach und Tübach",
@@ -13169,7 +13169,7 @@
   },
   {
    "slug": "752-512",
-   "path": "752-512",
+   "path": "7/752-512",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Zweckverband Abfallverwertung Bazenheid",
@@ -13190,7 +13190,7 @@
   },
   {
    "slug": "752-513",
-   "path": "752-513",
+   "path": "7/752-513",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St.Margrethen sowie die appenzell-ausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg",
@@ -13211,7 +13211,7 @@
   },
   {
    "slug": "752-514-1",
-   "path": "752-514-1",
+   "path": "7/752-514-1",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Zürich und St.Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland",
@@ -13232,7 +13232,7 @@
   },
   {
    "slug": "752-515",
-   "path": "752-515",
+   "path": "7/752-515",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Abwasserverband Thurau",
@@ -13253,7 +13253,7 @@
   },
   {
    "slug": "752-516",
-   "path": "752-516",
+   "path": "7/752-516",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal",
@@ -13274,7 +13274,7 @@
   },
   {
    "slug": "752-517",
-   "path": "752-517",
+   "path": "7/752-517",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal",
@@ -13295,7 +13295,7 @@
   },
   {
    "slug": "752-518",
-   "path": "752-518",
+   "path": "7/752-518",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der zentralen Abwasserreinigungsanlage Rosenbergsau",
@@ -13316,7 +13316,7 @@
   },
   {
    "slug": "752-519",
-   "path": "752-519",
+   "path": "7/752-519",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Bilten",
@@ -13337,7 +13337,7 @@
   },
   {
    "slug": "752-520",
-   "path": "752-520",
+   "path": "7/752-520",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb einer zentralen Abwasserreinigungsanlage Wald-Schönengrund",
@@ -13358,7 +13358,7 @@
   },
   {
    "slug": "752-522",
-   "path": "752-522",
+   "path": "7/752-522",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren",
@@ -13379,7 +13379,7 @@
   },
   {
    "slug": "752-523",
-   "path": "752-523",
+   "path": "7/752-523",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg",
@@ -13400,7 +13400,7 @@
   },
   {
    "slug": "752-524",
-   "path": "752-524",
+   "path": "7/752-524",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Anschluss von Gebieten des Bezirks Oberegg an die Kanalisation und die Abwasserreinigungsanlage Altstätten",
@@ -13421,7 +13421,7 @@
   },
   {
    "slug": "752-525",
-   "path": "752-525",
+   "path": "7/752-525",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Anschluss der Gemeinden Fläsch, Jenins und Maienfeld an die Abwasserreinigungsanlage Bad Ragaz",
@@ -13442,7 +13442,7 @@
   },
   {
    "slug": "752-526",
-   "path": "752-526",
+   "path": "7/752-526",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Anschluss des Gebietes Jonenwatt der Einwohnergemeinde Teufen an die Kanalisation und die Abwasserreinigungsanlage der politischen Gemeinde St.Gallen",
@@ -13463,7 +13463,7 @@
   },
   {
    "slug": "752-527",
-   "path": "752-527",
+   "path": "7/752-527",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband Kehrichtverwertung Rheintal",
@@ -13484,7 +13484,7 @@
   },
   {
    "slug": "752-528",
-   "path": "752-528",
+   "path": "7/752-528",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW",
@@ -13505,7 +13505,7 @@
   },
   {
    "slug": "752-529",
-   "path": "752-529",
+   "path": "7/752-529",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet",
@@ -13526,7 +13526,7 @@
   },
   {
    "slug": "752-530",
-   "path": "752-530",
+   "path": "7/752-530",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband Abwasserverband Obersee",
@@ -13547,7 +13547,7 @@
   },
   {
    "slug": "811-3",
-   "path": "811-3",
+   "path": "8/811-3",
    "id": null,
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -13568,7 +13568,7 @@
   },
   {
    "slug": "811-14",
-   "path": "811-14",
+   "path": "8/811-14",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge",
@@ -13589,7 +13589,7 @@
   },
   {
    "slug": "811-15",
-   "path": "811-15",
+   "path": "8/811-15",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2026",
@@ -13610,7 +13610,7 @@
   },
   {
    "slug": "811-81",
-   "path": "811-81",
+   "path": "8/811-81",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken",
@@ -13631,7 +13631,7 @@
   },
   {
    "slug": "811-711",
-   "path": "811-711",
+   "path": "8/811-711",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem Regierungsrat des Kantons St.Gallen über die Befreiung von Zuwendungen an gemeinnützige und wohltätige Zwecke von der Erbschafts-, Vermächtnis- und Schenkungssteuer",
@@ -13652,7 +13652,7 @@
   },
   {
    "slug": "811-714",
-   "path": "811-714",
+   "path": "8/811-714",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und dem Regierungsrat des Kantons St.Gallen betreffend die Erbschafts-, Vermächtnis- und Schenkungssteuer",
@@ -13673,7 +13673,7 @@
   },
   {
    "slug": "811-715",
-   "path": "811-715",
+   "path": "8/811-715",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons St.Gallen betreffend Steuerbefreiung für Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke",
@@ -13694,7 +13694,7 @@
   },
   {
    "slug": "811-716",
-   "path": "811-716",
+   "path": "8/811-716",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Luzern über Steuerbefreiung für Zuwendungen an kirchliche Zwecke",
@@ -13715,7 +13715,7 @@
   },
   {
    "slug": "811-717",
-   "path": "811-717",
+   "path": "8/811-717",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Stadt und dem Regierungsrat des Kantons St.Gallen über Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Zwecke",
@@ -13736,7 +13736,7 @@
   },
   {
    "slug": "811-718",
-   "path": "811-718",
+   "path": "8/811-718",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zug und St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer",
@@ -13757,7 +13757,7 @@
   },
   {
    "slug": "811-719",
-   "path": "811-719",
+   "path": "8/811-719",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Kanton Schaffhausen und dem Kanton St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer",
@@ -13778,7 +13778,7 @@
   },
   {
    "slug": "811-720",
-   "path": "811-720",
+   "path": "8/811-720",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Appenzell A.Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, kirchliche oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
@@ -13799,7 +13799,7 @@
   },
   {
    "slug": "811-721",
-   "path": "811-721",
+   "path": "8/811-721",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Staatsrat der Republik und des Kantons Neuenburg über die Befreiung bestimmter Zuwendungen von den Erbschafts- und Schenkungssteuern",
@@ -13820,7 +13820,7 @@
   },
   {
    "slug": "811-723",
-   "path": "811-723",
+   "path": "8/811-723",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -13841,7 +13841,7 @@
   },
   {
    "slug": "811-725",
-   "path": "811-725",
+   "path": "8/811-725",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Wallis und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -13862,7 +13862,7 @@
   },
   {
    "slug": "811-727",
-   "path": "811-727",
+   "path": "8/811-727",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -13883,7 +13883,7 @@
   },
   {
    "slug": "811-728",
-   "path": "811-728",
+   "path": "8/811-728",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -13904,7 +13904,7 @@
   },
   {
    "slug": "811-730",
-   "path": "811-730",
+   "path": "8/811-730",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Uri und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer",
@@ -13925,7 +13925,7 @@
   },
   {
    "slug": "813-3",
-   "path": "813-3",
+   "path": "8/813-3",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -13946,7 +13946,7 @@
   },
   {
    "slug": "813-30",
-   "path": "813-30",
+   "path": "8/813-30",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -13967,7 +13967,7 @@
   },
   {
    "slug": "813-31",
-   "path": "813-31",
+   "path": "8/813-31",
    "id": null,
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV)",
@@ -13988,7 +13988,7 @@
   },
   {
    "slug": "813-51",
-   "path": "813-51",
+   "path": "8/813-51",
    "id": null,
    "eli": null,
    "title": "Dekret über den Finanzausgleich (Ausgleichsdekret)",
@@ -14009,7 +14009,7 @@
   },
   {
    "slug": "821-5",
-   "path": "821-5",
+   "path": "8/821-5",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Kantons- und Gemeindeverwaltung",
@@ -14030,7 +14030,7 @@
   },
   {
    "slug": "831-51",
-   "path": "831-51",
+   "path": "8/831-51",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Zuweisung von ausserordentlichen Erträgen an das besondere Eigenkapital",
@@ -14051,7 +14051,7 @@
   },
   {
    "slug": "831-64",
-   "path": "831-64",
+   "path": "8/831-64",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die finanzielle Beteiligung des Kantons St.Gallen am Aufbau des Bundesverwaltungsgerichtes in St.Gallen",
@@ -14072,7 +14072,7 @@
   },
   {
    "slug": "841-1",
-   "path": "841-1",
+   "path": "8/841-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019",
@@ -14093,7 +14093,7 @@
   },
   {
    "slug": "841-4",
-   "path": "841-4",
+   "path": "8/841-4",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001",
@@ -14114,7 +14114,7 @@
   },
   {
    "slug": "841-5",
-   "path": "841-5",
+   "path": "8/841-5",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019",
@@ -14135,7 +14135,7 @@
   },
   {
    "slug": "841-32",
-   "path": "841-32",
+   "path": "8/841-32",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -14156,7 +14156,7 @@
   },
   {
    "slug": "841-50",
-   "path": "841-50",
+   "path": "8/841-50",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019",
@@ -14177,7 +14177,7 @@
   },
   {
    "slug": "841-51",
-   "path": "841-51",
+   "path": "8/841-51",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -14198,7 +14198,7 @@
   },
   {
    "slug": "851-3",
-   "path": "851-3",
+   "path": "8/851-3",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über den Salzverkauf",
@@ -14219,7 +14219,7 @@
   },
   {
    "slug": "851-31",
-   "path": "851-31",
+   "path": "8/851-31",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -14240,7 +14240,7 @@
   },
   {
    "slug": "853-115",
-   "path": "853-115",
+   "path": "8/853-115",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich",
@@ -14261,7 +14261,7 @@
   },
   {
    "slug": "853-151",
-   "path": "853-151",
+   "path": "8/853-151",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Solothurn über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung",
@@ -14282,7 +14282,7 @@
   },
   {
    "slug": "853-152",
-   "path": "853-152",
+   "path": "8/853-152",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Thurgau über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung",
@@ -14303,7 +14303,7 @@
   },
   {
    "slug": "853-153",
-   "path": "853-153",
+   "path": "8/853-153",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung",
@@ -14324,7 +14324,7 @@
   },
   {
    "slug": "853-154",
-   "path": "853-154",
+   "path": "8/853-154",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Appenzell A.Rh. über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung",
@@ -14345,7 +14345,7 @@
   },
   {
    "slug": "853-155",
-   "path": "853-155",
+   "path": "8/853-155",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber der Republik Österreich über die Anerkennung von Jagdkarten",
@@ -14366,7 +14366,7 @@
   },
   {
    "slug": "853-156",
-   "path": "853-156",
+   "path": "8/853-156",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Aargau über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14387,7 +14387,7 @@
   },
   {
    "slug": "853-157",
-   "path": "853-157",
+   "path": "8/853-157",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Luzern über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14408,7 +14408,7 @@
   },
   {
    "slug": "853-158",
-   "path": "853-158",
+   "path": "8/853-158",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14429,7 +14429,7 @@
   },
   {
    "slug": "853-159",
-   "path": "853-159",
+   "path": "8/853-159",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Glarus und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14450,7 +14450,7 @@
   },
   {
    "slug": "853-160",
-   "path": "853-160",
+   "path": "8/853-160",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Schaffhausen und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14471,7 +14471,7 @@
   },
   {
    "slug": "853-161",
-   "path": "853-161",
+   "path": "8/853-161",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung",
@@ -14492,7 +14492,7 @@
   },
   {
    "slug": "853-162",
-   "path": "853-162",
+   "path": "8/853-162",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Zug und St.Gallen über die Anerkennung der Jägerprüfung",
@@ -14513,7 +14513,7 @@
   },
   {
    "slug": "853-163",
-   "path": "853-163",
+   "path": "8/853-163",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen dem österreichischen Bundesland Niederösterreich und dem Kanton St.Gallen über die Anerkennung der Jägerprüfung",
@@ -14534,7 +14534,7 @@
   },
   {
    "slug": "853-164",
-   "path": "853-164",
+   "path": "8/853-164",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Bern und St.Gallen über die Anerkennung der Jägerprüfung",
@@ -14555,7 +14555,7 @@
   },
   {
    "slug": "854-2",
-   "path": "854-2",
+   "path": "8/854-2",
    "id": null,
    "eli": null,
    "title": "Taxtarif für die Fischerei",
@@ -14576,7 +14576,7 @@
   },
   {
    "slug": "854-311",
-   "path": "854-311",
+   "path": "8/854-311",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern",
@@ -14597,7 +14597,7 @@
   },
   {
    "slug": "854-350",
-   "path": "854-350",
+   "path": "8/854-350",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über den Beitritt zur Übereinkunft über die Fischerei im Zürichsee, Linthkanal und Walensee",
@@ -14618,7 +14618,7 @@
   },
   {
    "slug": "854-351",
-   "path": "854-351",
+   "path": "8/854-351",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
@@ -14639,7 +14639,7 @@
   },
   {
    "slug": "854-351-00",
-   "path": "854-351-00",
+   "path": "8/854-351-00",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Nachtrag zur Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
@@ -14660,7 +14660,7 @@
   },
   {
    "slug": "854-351-0",
-   "path": "854-351-0",
+   "path": "8/854-351-0",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zum Nachtrag zur Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
@@ -14681,7 +14681,7 @@
   },
   {
    "slug": "854-351-1",
-   "path": "854-351-1",
+   "path": "8/854-351-1",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen über die Fischerei im Walensee",
@@ -14702,7 +14702,7 @@
   },
   {
    "slug": "854-351-2",
-   "path": "854-351-2",
+   "path": "8/854-351-2",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen über die Fischerei im Linthkanal",
@@ -14723,7 +14723,7 @@
   },
   {
    "slug": "854-351-3",
-   "path": "854-351-3",
+   "path": "8/854-351-3",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee",
@@ -14744,7 +14744,7 @@
   },
   {
    "slug": "854-353",
-   "path": "854-353",
+   "path": "8/854-353",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Neubau des kantonalen Fischereizentrums in Steinach",
@@ -14765,7 +14765,7 @@
   },
   {
    "slug": "854-371",
-   "path": "854-371",
+   "path": "8/854-371",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee",
@@ -14786,7 +14786,7 @@
   },
   {
    "slug": "854-373",
-   "path": "854-373",
+   "path": "8/854-373",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen Grenzgewässern",
@@ -14807,7 +14807,7 @@
   },
   {
    "slug": "854-374",
-   "path": "854-374",
+   "path": "8/854-374",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern",
@@ -14828,7 +14828,7 @@
   },
   {
    "slug": "854-375",
-   "path": "854-375",
+   "path": "8/854-375",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Angelfischerei im schwyzerisch-st.gallischen Gebiet des Zürich-Obersees",
@@ -14849,7 +14849,7 @@
   },
   {
    "slug": "862-11",
-   "path": "862-11",
+   "path": "8/862-11",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Kantonen St.Gallen und Appenzell A.Rh. betreffend die Gründung einer Gesellschaft «St.Gallisch-Appenzellische Kraftwerke AG»",
@@ -14870,7 +14870,7 @@
   },
   {
    "slug": "862-14",
-   "path": "862-14",
+   "path": "8/862-14",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den St.Gallisch-Appenzellischen Kraftwerken AG in St.Gallen, im nachstehenden «SAK» genannt, und dem Kanton Appenzell I.Rh., im nachstehenden «Kanton» genannt, betreffend Beitritt des Kantons Appenzell I.Rh. zu den SAK",
@@ -14891,7 +14891,7 @@
   },
   {
    "slug": "863-2",
-   "path": "863-2",
+   "path": "8/863-2",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Umwandlung des Amtes für Informatik in eine Aktiengesellschaft",
@@ -14912,7 +14912,7 @@
   },
   {
    "slug": "864-10",
-   "path": "864-10",
+   "path": "8/864-10",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über eine Einmaleinlage in die St.Galler Pensionskasse",
@@ -14933,7 +14933,7 @@
   },
   {
    "slug": "869-1",
-   "path": "869-1",
+   "path": "8/869-1",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Auslagerung des Betriebs des Steinbruchs Starkenbach in eine Aktiengesellschaft",
@@ -14954,7 +14954,7 @@
   },
   {
    "slug": "871-14",
-   "path": "871-14",
+   "path": "8/871-14",
    "id": null,
    "eli": null,
    "title": "Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften",
@@ -14975,7 +14975,7 @@
   },
   {
    "slug": "873-13",
-   "path": "873-13",
+   "path": "8/873-13",
    "id": null,
    "eli": null,
    "title": "Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über die Grundprämienansätze der Gebäudeversicherung",
@@ -14996,7 +14996,7 @@
   },
   {
    "slug": "911-512",
-   "path": "911-512",
+   "path": "9/911-512",
    "id": null,
    "eli": null,
    "title": "Regierungsbeschluss über die Übergangsregelung zum Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge",
@@ -15017,7 +15017,7 @@
   },
   {
    "slug": "911-513",
-   "path": "911-513",
+   "path": "9/911-513",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über die Anrechnung der Dauer des Wohnsitzes in den Kantonen Appenzell I.Rh. und Appenzell A.Rh. für den Anspruch auf Bevorschussung von Unterhaltsbeiträgen",
@@ -15038,7 +15038,7 @@
   },
   {
    "slug": "912-121",
-   "path": "912-121",
+   "path": "9/912-121",
    "id": null,
    "eli": null,
    "title": "Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze",
@@ -15059,7 +15059,7 @@
   },
   {
    "slug": "914-5",
-   "path": "914-5",
+   "path": "9/914-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren für Amtshandlungen der Grundbuchämter und für die Durchführung von Grundstückschätzungen",
@@ -15080,7 +15080,7 @@
   },
   {
    "slug": "914-371",
-   "path": "914-371",
+   "path": "9/914-371",
    "id": null,
    "eli": null,
    "title": "Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
@@ -15101,7 +15101,7 @@
   },
   {
    "slug": "914-372",
-   "path": "914-372",
+   "path": "9/914-372",
    "id": null,
    "eli": null,
    "title": "Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
@@ -15122,7 +15122,7 @@
   },
   {
    "slug": "941-10",
-   "path": "941-10",
+   "path": "9/941-10",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Zahl der Richterinnen und Richter",
@@ -15143,7 +15143,7 @@
   },
   {
    "slug": "941-12",
-   "path": "941-12",
+   "path": "9/941-12",
    "id": null,
    "eli": null,
    "title": "Gerichtskostenverordnung",
@@ -15164,7 +15164,7 @@
   },
   {
    "slug": "941-21",
-   "path": "941-21",
+   "path": "9/941-21",
    "id": null,
    "eli": null,
    "title": "Gerichtsordnung",
@@ -15185,7 +15185,7 @@
   },
   {
    "slug": "941-91",
-   "path": "941-91",
+   "path": "9/941-91",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Instandsetzung und Umnutzung der Schützengasse 1 in St.Gallen für das Kreisgericht St.Gallen",
@@ -15206,7 +15206,7 @@
   },
   {
    "slug": "961-2",
-   "path": "961-2",
+   "path": "9/961-2",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
@@ -15227,7 +15227,7 @@
   },
   {
    "slug": "962-1",
-   "path": "962-1",
+   "path": "9/962-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung",
@@ -15248,7 +15248,7 @@
   },
   {
    "slug": "962-51",
-   "path": "962-51",
+   "path": "9/962-51",
    "id": null,
    "eli": null,
    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -15269,7 +15269,7 @@
   },
   {
    "slug": "962-96",
-   "path": "962-96",
+   "path": "9/962-96",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über den Bau des Unterhalts- und Handwerkszentrums der Strafanstalt Saxerriet",
@@ -15290,7 +15290,7 @@
   },
   {
    "slug": "962-97",
-   "path": "962-97",
+   "path": "9/962-97",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Erweiterung und Erneuerung des Regionalgefängnisses und der Staatsanwaltschaft Altstätten",
@@ -15311,7 +15311,7 @@
   },
   {
    "slug": "963-73",
-   "path": "963-73",
+   "path": "9/963-73",
    "id": null,
    "eli": null,
    "title": "Prüfungs- und Bewilligungsreglement für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten",
@@ -15332,7 +15332,7 @@
   },
   {
    "slug": "963-75",
-   "path": "963-75",
+   "path": "9/963-75",
    "id": null,
    "eli": null,
    "title": "Honorarordnung",
