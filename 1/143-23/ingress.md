@@ -1,5 +1,5 @@
-# Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2026
-vom 16.12.2025
+# Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2027
+vom 08.12.2026
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung von Art. 37 des Personalgesetzes vom 25. Januar 2011
