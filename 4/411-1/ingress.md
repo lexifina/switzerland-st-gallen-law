@@ -1,5 +1,7 @@
 # Gesetz über das Militärwesen
-vom 29.12.1941
-Der Grosse Rat des Kantons St.Gallen,
-nach Kenntnisnahme von einer Botschaft des Regierungsrates vom 25. April 1941,
-erlässt als Gesetz:
+vom 10.11.2026
+Der Kantonsrat des Kantons St.Gallen
+hat von der Botschaft der Regierung vom 20. Januar 2026 Kenntnis genommen und
+erlässt
+in Ausführung der Bundesgesetzgebung über die militärische Verteidigung
+als Gesetz:
