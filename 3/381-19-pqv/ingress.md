@@ -1,4 +1,4 @@
-# Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte
+# Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte sowie in spezialisierten Pflegeeinrichtungen
 (PQV)
 vom 10.11.2015
 Die Regierung des Kantons St.Gallen
