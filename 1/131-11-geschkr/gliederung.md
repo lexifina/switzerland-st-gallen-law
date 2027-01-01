@@ -9,7 +9,8 @@
 ### (1.4.) 4. Fraktionen
 ### (1.5.) 5. Mitglieder
 ### (1.6.) 6. Regierung und Verwaltung
-### (1.7.) 7. Parlamentsdienste
+### (1.7.) …
+### (1.7.bis) 7bis. Parlamentsdienste
 ### (1.8.) 8. Sitzungs- und Arbeitsräume
 ## (2.) II. Verfahren der Kommissionen
 ### (2.1.) 1. Sitzungen
@@ -23,7 +24,7 @@
 ### (3.2.) 2. Beratungen
 #### (3.2.1.) a) allgemeine Regeln
 #### (3.2.2.) b) Vorlagen
-#### (3.2.3.) c) parlamentarische Vorstösse
+#### (3.2.3.) c) Vorstösse
 #### (3.2.3bis.) cbis) Standesbegehren
 #### (3.2.4.) d) Fragestunde
 #### (3.2.5.) e) Ersuchen zuhanden des Kantonsrates
