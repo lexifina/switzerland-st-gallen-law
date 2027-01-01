@@ -1,0 +1,2 @@
+# Art. 56a c) des II. Nachtrags vom 8. Dezember 2026
+1 Bei Betreuungsverhältnissen ab 1. Januar 2027, die bereits zuvor bestanden und für die im Rahmen eines Pilotprojekts Abgeltungen der Mehrkosten für die inklusive familienergänzende Kinderbetreuung ausgerichtet wurden, verfügt das Amt für Soziales Abgeltungen im Sinn dieses Nachtrags mit Wirkung ab 1. Januar 2027. Art. 47d Abs. 1–4 dieses Erlasses werden nicht angewendet.
