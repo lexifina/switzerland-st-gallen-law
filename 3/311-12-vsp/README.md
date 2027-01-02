@@ -1,6 +1,6 @@
 # Verordnung über den Schutz vor Passivrauchen
 
-VSP · 3 versions, from 2010-07-01 (latest in force: 2025-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/311.12>
+VSP · 4 versions, from 2010-07-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/311.12>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -14,7 +14,7 @@ VSP · 3 versions, from 2010-07-01 (latest in force: 2025-01-01) · <https://www
 | Art. 8 | [art-008.md](art-008.md) | 0 |  |
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
-| Art. 10a | [art-010a.md](art-010a.md) | 1 | 2025-01-01 |
+| Art. 10a | [art-010a.md](art-010a.md) | 2 | 2027-01-01 |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 12 | [art-012.md](art-012.md) | 1 | 2014-01-01 |
 | Art. 13 | [art-013.md](art-013.md) | 0 |  |

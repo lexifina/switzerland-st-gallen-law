@@ -1,6 +1,6 @@
 # Verordnung über die soziale Sicherung und Integration von Menschen mit Behinderung
 
-BehV · 2 versions, from 2013-01-01 (latest in force: 2022-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/381.41>
+BehV · 3 versions, from 2013-01-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/381.41>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -52,6 +52,15 @@ BehV · 2 versions, from 2013-01-01 (latest in force: 2022-01-01) · <https://ww
 | Art. 45 | [art-045.md](art-045.md) | 0 |  |
 | Art. 46 | [art-046.md](art-046.md) | 0 |  |
 | Art. 47 | [art-047.md](art-047.md) | 0 |  |
+| Art. 47a | [art-047a.md](art-047a.md) | 1 | 2027-01-01 |
+| Art. 47b | [art-047b.md](art-047b.md) | 1 | 2027-01-01 |
+| Art. 47c | [art-047c.md](art-047c.md) | 1 | 2027-01-01 |
+| Art. 47d | [art-047d.md](art-047d.md) | 1 | 2027-01-01 |
+| Art. 47e | [art-047e.md](art-047e.md) | 1 | 2027-01-01 |
+| Art. 47f | [art-047f.md](art-047f.md) | 1 | 2027-01-01 |
+| Art. 47g | [art-047g.md](art-047g.md) | 1 | 2027-01-01 |
+| Art. 47h | [art-047h.md](art-047h.md) | 1 | 2027-01-01 |
+| Art. 47i | [art-047i.md](art-047i.md) | 1 | 2027-01-01 |
 | Art. 48 | [art-048.md](art-048.md) | 0 |  |
 | Art. 49 | [art-049.md](art-049.md) | 0 |  |
 | Art. 50 | [art-050.md](art-050.md) | 0 |  |
@@ -61,6 +70,7 @@ BehV · 2 versions, from 2013-01-01 (latest in force: 2022-01-01) · <https://ww
 | Art. 54 | [art-054.md](art-054.md) | 0 |  |
 | Art. 55 | [art-055.md](art-055.md) | 0 |  |
 | Art. 56 | [art-056.md](art-056.md) | 0 |  |
+| Art. 56a | [art-056a.md](art-056a.md) | 1 | 2027-01-01 |
 | Art. 57 | [art-057.md](art-057.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 0 |  |
+| Gliederung | [gliederung.md](gliederung.md) | 1 | 2027-01-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 0 |  |

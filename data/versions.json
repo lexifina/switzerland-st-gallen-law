@@ -4526,7 +4526,7 @@
      "text_as_of": null,
      "units": 194,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/1777",
-     "sha256": "e7d573a41ff3507c6424e9891a95c7742a02d89463a38b8081b7eb5895a6d093"
+     "sha256": "0c5e9fd38d5df44583d37724903100263e8176ce41c18e2313dded00205bb8e3"
     },
     {
      "from": "2014-11-26",
@@ -4535,7 +4535,7 @@
      "text_as_of": null,
      "units": 196,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/1914",
-     "sha256": "97559ff0e0d1bb3130be17f5fec3a4492d0213ef202ff817ea926d1e1724c12a"
+     "sha256": "483f1d2caa7e89f7b7f2dfc6073e8f0f3dd56a1866cd41a56a1c1ab43b4b0e79"
     },
     {
      "from": "2016-06-01",
@@ -4544,7 +4544,7 @@
      "text_as_of": null,
      "units": 199,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2100",
-     "sha256": "2764495f4a9ab3916cc06349a9dbd9f180bfbc468a15d625a871129fb34e333e"
+     "sha256": "7ef0dff8f620579bf479edb75c8a2b72a901e58dd6e9bf8186ea2553c617228e"
     },
     {
      "from": "2019-09-18",
@@ -4553,7 +4553,7 @@
      "text_as_of": null,
      "units": 200,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2795",
-     "sha256": "96d986b52c3bf0ef1ac5dcac21fb2187cd11247e427b29174b5bdccc5eec4171"
+     "sha256": "f934f9fc03477b952f700d6fe423bfb1146c70d94b85e12ae8834a0e78bddb7a"
     },
     {
      "from": "2020-06-01",
@@ -4562,7 +4562,7 @@
      "text_as_of": null,
      "units": 201,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3108",
-     "sha256": "2fd71c88ec3289f53837c99f0c34f4b95dec14bb95f206c37b83c21708de8779"
+     "sha256": "51ee27f06314ae64703f8165cd73f08dbb00d980ec3e9226eebddc071cc9a373"
     },
     {
      "from": "2022-01-01",
@@ -4571,7 +4571,7 @@
      "text_as_of": null,
      "units": 202,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3302",
-     "sha256": "481694fa99ab9aad11bde1d33ab2670f6cf37fd27f3eb3f8b13a126933fb6dd6"
+     "sha256": "9721c19098bdc24bbd8bd6cb324076c49bf74fdfb582ec748072cb8374d78295"
     },
     {
      "from": "2022-06-01",
@@ -4580,7 +4580,7 @@
      "text_as_of": null,
      "units": 202,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3303",
-     "sha256": "90d0104ade6890b6d43e71092bcbeda869b4303bc152c8c694cc8eabce17692a"
+     "sha256": "e02146676691f61be0bacc8739b46390568e13c4e721f7dacfde477d260cc9e4"
     },
     {
      "from": "2022-11-30",
@@ -4589,7 +4589,7 @@
      "text_as_of": null,
      "units": 202,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3411",
-     "sha256": "5bbe700f1f74de86c1915609ac866161785580bf6eac03fe5a7982bbcdd7d7b1"
+     "sha256": "d515daa39342a5dd169a9d58c30a93bcd741e14f00d0b75990b7a0ee3de50acc"
     },
     {
      "from": "2023-07-01",
@@ -4598,7 +4598,7 @@
      "text_as_of": null,
      "units": 204,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3520",
-     "sha256": "74d95797c41ac45be34e13e9e4b7c7b96661e09c01736ab7c9d9e53eb34b59e7"
+     "sha256": "6f86b27a070792aaa99f5e76b3ae37b10b0d05895e23f7619f4370c05a6e9e1c"
     },
     {
      "from": "2025-01-01",
@@ -4607,16 +4607,25 @@
      "text_as_of": null,
      "units": 205,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3707",
-     "sha256": "10e5aaffeb347e1f9488f33127c519eb88b67c0f12336b08c7163bfd8da7ab77"
+     "sha256": "584e87f6c79a2baf0c0c0a2f45437e3f55d8faee43114fbcc9a5f14249dbeb50"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 205,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3846",
+     "sha256": "da62c786a41ca028c59d8ad40591275fe4bf5dbce822493faa91e418f4872669"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 205,
+     "units": 206,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11",
-     "sha256": "ca6cf90d99c696638018c4db892dccf7b9e02ed0196d2b30c599fa669c93751d"
+     "sha256": "4b5fbbc35f61f9f16133a21a1b3cd0c9605516a363ff8aa27cbb7e612bbbfd69"
     }
    ]
   },
@@ -5244,7 +5253,7 @@
   {
    "slug": "143-23",
    "short": "sGS 143.23",
-   "title": "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2026",
+   "title": "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2027",
    "url": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/143.23",
    "versions": [
     {
@@ -5254,7 +5263,7 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/945",
-     "sha256": "6c48d0c379c66358f424c0bac8eb8b81b40594a9c7527f774157153f081fb192"
+     "sha256": "c12d759fd172dc1b0e16f374a0ba928b98ae2bdfde6f9816889b76baecc7293e"
     },
     {
      "from": "2014-01-01",
@@ -5263,7 +5272,7 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/1339",
-     "sha256": "f20df0e5686c68547b190b519604fa811d5480b602e848a6f6b0244a06060380"
+     "sha256": "fdc85ddb66a95afb817906646326e516c8da140ec8e52e0118386cb48a69512b"
     },
     {
      "from": "2015-01-01",
@@ -5272,7 +5281,7 @@
      "text_as_of": null,
      "units": 5,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/1800",
-     "sha256": "c6e79df43b5ab9fa99f378543ad8f5a456fd7545fced241285e8c26d817aba1b"
+     "sha256": "b276969c9f0134f330ef1cfca94638ec3774e8d23be5a4dd4bf4795507671773"
     },
     {
      "from": "2016-01-01",
@@ -5281,7 +5290,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/2013",
-     "sha256": "cd8fbd152e2938d368cfd4da75ef040def9643c474c37bcb928dc36615ba8cb0"
+     "sha256": "3b0066bc7ecbf6d833e2c0bc60ff5ab17e68175060e29e4dba72ea8c1c12503f"
     },
     {
      "from": "2017-01-01",
@@ -5290,7 +5299,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/2171",
-     "sha256": "bee7d7585693b0bb7b633caf85de579d168684a761f354c70c2e0ff38eaa23ce"
+     "sha256": "518810c5397144dc34c89ff823c36844d6d7d66a4305918b8530335d50db110f"
     },
     {
      "from": "2018-01-01",
@@ -5299,7 +5308,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/2339",
-     "sha256": "b541cf72f64107b3cdddf57107cb2c29f040a2e1b738c0dff75b4a310559522f"
+     "sha256": "b2a03dd969fcd300636f468da1837acd8917de227eddaaa075800d2a14119c34"
     },
     {
      "from": "2019-01-01",
@@ -5308,7 +5317,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/2488",
-     "sha256": "91a7f162447b542b056162fce906398ad25c2f2ed38015a8781178b914030c3a"
+     "sha256": "0dd49e27878e9cb9a5b775922251fa21401067362180144d4519ad8b849c2164"
     },
     {
      "from": "2020-01-01",
@@ -5317,7 +5326,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/2870",
-     "sha256": "2b5addf4f9bb0e788430c683db9619f7a52a632190bce2a9f2b5304c8976f70d"
+     "sha256": "f8e2ca6a47125c46ab3a0f65323ef9df93380fa1b08570217284d9a6405de9a2"
     },
     {
      "from": "2021-01-01",
@@ -5326,7 +5335,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3045",
-     "sha256": "702aad005e4ebeb8512715143927f77ec76a9097b84f4b1847423654bc6f0e2f"
+     "sha256": "e2d8a122cdda3eb86d12990709f527c28a347053cdb1eff3005630d1278b5362"
     },
     {
      "from": "2022-01-01",
@@ -5335,7 +5344,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3311",
-     "sha256": "6a0684049d8f1bf45f80c58d5551f3065320552c15f23f9cae95d13a61b0c15e"
+     "sha256": "118e993e8b3209eeefc38713f03132314a897084de7d8148e9acf163f68adb8c"
     },
     {
      "from": "2023-01-01",
@@ -5344,7 +5353,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3440",
-     "sha256": "3d39420bea64016e41d0b0f938ab0e4e8d4109abf325eb51ed39a0290db660e9"
+     "sha256": "9cae82439ac3162c3dcfe49f49602dfa2d10c70e37db6d9eafa204a690b53f74"
     },
     {
      "from": "2024-01-01",
@@ -5353,7 +5362,7 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3571",
-     "sha256": "1c02d6476a864b04badbaee6e5a4234fcfeb44e707a6dd4bb85475ddba7752fd"
+     "sha256": "f108908d9eb2ecc8524f612d76d059535659a82e349a5ca172a82e4e7ea698e7"
     },
     {
      "from": "2025-01-01",
@@ -5362,16 +5371,25 @@
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3727",
-     "sha256": "ccb41f458fbcc5025c40bff63c175797da1c50ff43bd6d33a79f4d3f1c585f40"
+     "sha256": "adaad6cd57b1631f024046939a86e5a898c2ce17e13dbbada35406555e771f48"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 3,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23/versions/3853",
+     "sha256": "dd85e4451072c781523e0162d225f8176ea9d5ee1fef87388717af854b0bcabc"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 3,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.23",
-     "sha256": "4998d232d1b018ca0754fb1a21d602bbaa21c3df374ef0a240f3c69cfb00fb10"
+     "sha256": "9537d0586e617cb1ed9c3c7c102163815c692c9df686b31612f59b865a7c97db"
     }
    ]
   },
@@ -6950,16 +6968,25 @@
      "text_as_of": null,
      "units": 33,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.11/versions/2437",
-     "sha256": "f215dc37f42742bd58cc8cc161379e26e14ff996673fa7dd4491ec3ac0ed8851"
+     "sha256": "c01875a9bc06d44e86f9f16ec7837dc775974bc53b2d32b4e190d54514b033a5"
     },
     {
      "from": "2019-08-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 33,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.11/versions/2770",
+     "sha256": "4b75ca41efcfe06333e6919bcd5007f4ee9ac6dfaf723032f9d0b6948e7c489f"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 33,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.11",
-     "sha256": "def277ea842cc5946cb50712e531c86c303b2ad74fc2a9fb25a644b8c867844b"
+     "sha256": "e77b948211c69396b5a5b83df960f184bb11bc0cc86647746b0dc39b41b17305"
     }
    ]
   },
@@ -7028,7 +7055,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/1221",
-     "sha256": "44d9065b09c043a6c13937ff8c552a56e6e3eec483cf69f28fc3150f32477ef4"
+     "sha256": "60f8b415852945e664e0e139617ca1e5433d522b0b54fba19e8df26b27bbe13e"
     },
     {
      "from": "2014-01-01",
@@ -7037,16 +7064,25 @@
      "text_as_of": null,
      "units": 17,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/1349",
-     "sha256": "478cea95665942b6adbf945a61ff61e310f36d68696e768f2d23a8a0c7b2f1b2"
+     "sha256": "853ac7a927d8eb0f0c87bc5cbb44897ff505802206bc3d82ad6d8bd4174bbedb"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 18,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/3693",
+     "sha256": "880ac99277de9b909fed770c476c14094b831dde65eb1ea6f1b267eeecfacfff"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 18,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12",
-     "sha256": "bb34890939503b16c52ffeeaf3556c78f9e23e5304ef6a4b3d6fdc91cc666297"
+     "sha256": "d9fe23e873dc3ceb68be8688c20ff69f8fb6d46ac4d70ef881777f6dd448366d"
     }
    ]
   },
@@ -7160,7 +7196,7 @@
      "text_as_of": null,
      "units": 42,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.21/versions/3736",
-     "sha256": "7f116c36f51db4d75a1b7b4a0f71b7fc77055ee984f4892a249ced05d359a4de"
+     "sha256": "7ec232673455104ccf7f4526d88f5bc0c07d3f925633c9c506fb07884ca55098"
     },
     {
      "from": "2026-01-01",
@@ -7168,8 +7204,8 @@
      "status": "in force",
      "text_as_of": null,
      "units": 42,
-     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.21",
-     "sha256": "59ca84477d79a0910496abf905554cfe2cfdb24639cd6d61759df9bbaab75362"
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.21/versions/3854",
+     "sha256": "9aae8dbec5862d0fec366358804b7354c215d8b4a0823baef23fedf5f5eb6a3d"
     }
    ]
   },
@@ -8374,7 +8410,7 @@
   {
    "slug": "381-19-pqv",
    "short": "PQV",
-   "title": "Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte",
+   "title": "Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte sowie in spezialisierten Pflegeeinrichtungen",
    "url": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/381.19",
    "versions": [
     {
@@ -8384,16 +8420,25 @@
      "text_as_of": null,
      "units": 20,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19/versions/2268",
-     "sha256": "248105837d60f897e01b12f526c59cd8119ac00495378b18b4292c4f9863869e"
+     "sha256": "b212da2cf7bbf5ea36a8aca171f8c7fb9b989bd6828c1e16ac63977c582f4b13"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 20,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19/versions/3734",
+     "sha256": "f2e9137cefa3acbc86bfa42d4a011b45ec6b6cd2349a87ef2f6d4abd490d0d24"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 20,
+     "units": 28,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19",
-     "sha256": "9e1e107270f6004f020394c95a5ed6764ae184373b91fbd3fbcbab758247caa5"
+     "sha256": "dc57f3e1c588cabedabbf71ad0de9b467015d5d92a1921c1336408b6727fc60b"
     }
    ]
   },
@@ -8427,16 +8472,25 @@
      "text_as_of": null,
      "units": 59,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.41/versions/972",
-     "sha256": "9775c1945118543d6b5d57345c16bc06b2e3723c8a434530f5f5524bcfcfe04e"
+     "sha256": "a7d7547e2167cc24b953c3135ae36c7cce2839746cf0c88c8089aedf0a32891b"
     },
     {
      "from": "2022-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 60,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.41/versions/3279",
+     "sha256": "a756d5c10f51a5f4e1246c04e60d940a6d5f55b4c5c7dae9e3218655654c2939"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 60,
+     "units": 70,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.41",
-     "sha256": "0c70a175e8261f9b1a6f6afb4a882068711d05c76b2a151e2cd0b4202665ec73"
+     "sha256": "b518f0f8f946dd14a2c3efbb4197433f96a270e372a5b46f3525a493f9f47062"
     }
    ]
   },
@@ -19166,6 +19220,23 @@
      "units": 1,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/963.75",
      "sha256": "690d1d6ec163c0f641b256bc75631d487392ea3ca660573c2bb3e220ed91eb90"
+    }
+   ]
+  },
+  {
+   "slug": "311-14",
+   "short": "sGS 311.14",
+   "title": "Einführungsverordnung zur Bundesgesetzgebung über Tabakprodukte und elektronische Zigaretten",
+   "url": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/311.14",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 5,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.14",
+     "sha256": "b97e10361404d788f505aed5d54170d7678f7c239660b3917f50a6e33d606a20"
     }
    ]
   }
