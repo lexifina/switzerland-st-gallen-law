@@ -2053,7 +2053,7 @@
      "text_as_of": null,
      "units": 44,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/971",
-     "sha256": "e8e3b736d10cdf8150230b6c9073a82ac0c1d07717919dfcf930f87decb4e98a"
+     "sha256": "85c2bc534555b65dfe500c6dd3b774f182e750dbd3d3908480a097f0e2ce8c50"
     },
     {
      "from": "2015-01-01",
@@ -2062,7 +2062,7 @@
      "text_as_of": null,
      "units": 44,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/1758",
-     "sha256": "443d9047f40b16db70fcef6b9cf180b3f207ef0b1ffd52255ac94c2fd88bfbe6"
+     "sha256": "452c53904e259caba79155cce3545fbe875dfa32960b372cbde7c4ea43fc0ee5"
     },
     {
      "from": "2019-04-01",
@@ -2071,16 +2071,25 @@
      "text_as_of": null,
      "units": 44,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/2525",
-     "sha256": "d29595b4e24d9f700f547821288196748ca4bcbd9e777e02eff08224c2e3376d"
+     "sha256": "8bc44939dcecd318a6e65905890d167cfa099a402e7aa2fabe380a16dfd3f209"
     },
     {
      "from": "2026-10-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 45,
+     "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/3934",
+     "sha256": "f6ab16190ccdf1fdb3bbac6b0ab47488a19831862523506e70f7f1b67d4dfeba"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 44,
+     "units": 49,
      "source_url": "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4",
-     "sha256": "10bf5e95ce21559738f466e726b6b11a19661f73c4cdbfcb545d3013bfab1715"
+     "sha256": "b0718bf03681d26cf4c8b5e1079f54daf394c6b1667f6b80d44655ad5d675b9e"
     }
    ]
   },
