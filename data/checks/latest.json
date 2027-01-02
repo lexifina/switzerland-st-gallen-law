@@ -1,35 +1,77 @@
 {
- "generated": "2027-01-02T15:16:10Z",
+ "generated": "2027-01-02T16:51:30Z",
  "latest": {
   "lexwork-st-gallen|switzerland/st-gallen/acts": {
-   "attempt": 8,
+   "attempt": 1,
    "audit": null,
-   "census": {},
-   "check_id": "ch-lexwork-st-gallen-20270102T150722Z",
-   "commits": null,
+   "census": {
+    "checked": 733,
+    "current": 698,
+    "gone": 2,
+    "held": 733,
+    "pending": 33,
+    "source_in_scope": 731
+   },
+   "check_id": "ch-lexwork-st-gallen-20270102T164547Z",
+   "commits": {
+    "count": 14,
+    "from": "b4065ff99aff56314149e290632101d2c7b8fdd9",
+    "to": "44eaff1c8dc59b5f93aa580485518d9cb210087b"
+   },
    "corpus": "switzerland/st-gallen/acts",
-   "error": "RuntimeError: switzerland-st-gallen-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2027-01-02T15:07:25Z",
+   "error": null,
+   "finished": "2027-01-02T16:51:30Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "failed",
+   "gap": 35,
+   "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
+   "outcome": "changed",
    "published": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "411-11"
+    ],
+    "changed": [
+     "213.1",
+     "273.1",
+     "331.112",
+     "331.21",
+     "411.1",
+     "453.1",
+     "710.5",
+     "711.73",
+     "751.1",
+     "814.11",
+     "911.1"
+    ],
     "removed": []
    },
-   "requests": 0,
-   "runner": "lawwatch switzerland (08a05acd17)",
+   "requests": 387,
+   "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
-    "removed": []
+    "added": [
+     "411-11"
+    ],
+    "changed": [
+     "213.1",
+     "273.1",
+     "331.112",
+     "331.21",
+     "411.1",
+     "453.1",
+     "710.5",
+     "711.73",
+     "751.1",
+     "814.11",
+     "911.1"
+    ],
+    "removed": [
+     "411-5",
+     "411-15"
+    ]
    },
-   "snapshot": null,
+   "snapshot": "731 acts in force (www.gesetzessammlung.sg.ch)",
    "source": "lexwork-st-gallen",
-   "started": "2027-01-02T15:07:22Z",
+   "started": "2027-01-02T16:45:47Z",
    "unexplained": 0,
    "verify": null
   }
