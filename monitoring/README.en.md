@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for St Gallen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 16:51 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 387 addresses read; 1 added, 11 changed, 2 removed; changes found; 35 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 17:03 UTC, St Gallen: systematic collection (www.gesetzessammlung.sg.ch): 269 addresses read; 0 added, 0 changed, 0 removed; no change; 52 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [St Gallen: systematic collection (www.gesetzessammlung.sg.ch)](https://www.gesetzessammlung.sg.ch/) | `<act>/` | daily | 2027-01-02 16:51 UTC | changes found | watched |
+| [St Gallen: systematic collection (www.gesetzessammlung.sg.ch)](https://www.gesetzessammlung.sg.ch/) | `<act>/` | daily | 2027-01-02 17:03 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:59](checks/2027-01.md#ch-lexwork-st-gallen-20270102t165932z) | lexwork-st-gallen | 269 | 0 | 0 | 0 | 52 (0) | no change | — |
 | [2027-01-02 16:45](checks/2027-01.md#ch-lexwork-st-gallen-20270102t164547z) | lexwork-st-gallen | 387 | 1 | 11 | 2 | 35 (0) | changes found | [14](https://github.com/lexifina/switzerland-st-gallen-law/compare/b4065ff99aff...44eaff1c8dc5) |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-st-gallen-20270102t150722z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-st-gallen-20270102t140741z) | lexwork-st-gallen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |

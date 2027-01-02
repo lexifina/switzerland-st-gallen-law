@@ -6,8 +6,8 @@
  "totals": {
   "acts": 733,
   "by_status": {
-   "current": 698,
-   "pending-change": 35,
+   "current": 681,
+   "pending-change": 52,
    "stale": 0,
    "unverified": 0,
    "source-unavailable": 0

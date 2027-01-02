@@ -6,6 +6,8 @@ The German-language official law of the canton of St.Gallen, Switzerland, from t
 
 ## What this repository holds
 
+**733 acts with 1,497 dated versions, 2027-01-02.** New law is added automatically from the canton's systematic collection. [data/acts.json](data/acts.json) lists every act, including those added after the tables here were written.
+
 731 acts and 1479 source versions. The original 344 acts retain their dated histories; 387 additional acts each contain one current consolidated version, labelled oldest version available. Earlier versions of those additions are outside this record.
 
 The additional acts contain complete text in a single `text.md` file, including operative tables and source notes. Their separately published textual annexes are retained in `annexes.md`. Normative graphical figures, including service-allocation matrices whose coloured cells carry legal meaning, are outside this textual record pending an image supplement. Separate PDF annexes of the original 344 acts have not yet been restored.

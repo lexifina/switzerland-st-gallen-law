@@ -1,77 +1,42 @@
 {
- "generated": "2027-01-02T16:51:30Z",
+ "generated": "2027-01-02T17:03:18Z",
  "latest": {
   "lexwork-st-gallen|switzerland/st-gallen/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
     "checked": 733,
-    "current": 698,
+    "current": 681,
     "gone": 2,
     "held": 733,
-    "pending": 33,
+    "pending": 50,
     "source_in_scope": 731
    },
-   "check_id": "ch-lexwork-st-gallen-20270102T164547Z",
-   "commits": {
-    "count": 14,
-    "from": "b4065ff99aff56314149e290632101d2c7b8fdd9",
-    "to": "44eaff1c8dc59b5f93aa580485518d9cb210087b"
-   },
+   "check_id": "ch-lexwork-st-gallen-20270102T165932Z",
+   "commits": null,
    "corpus": "switzerland/st-gallen/acts",
    "error": null,
-   "finished": "2027-01-02T16:51:30Z",
+   "finished": "2027-01-02T17:03:18Z",
    "flags": [],
-   "gap": 35,
+   "gap": 52,
    "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "411-11"
-    ],
-    "changed": [
-     "213.1",
-     "273.1",
-     "331.112",
-     "331.21",
-     "411.1",
-     "453.1",
-     "710.5",
-     "711.73",
-     "751.1",
-     "814.11",
-     "911.1"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
-   "requests": 387,
+   "requests": 269,
    "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "411-11"
-    ],
-    "changed": [
-     "213.1",
-     "273.1",
-     "331.112",
-     "331.21",
-     "411.1",
-     "453.1",
-     "710.5",
-     "711.73",
-     "751.1",
-     "814.11",
-     "911.1"
-    ],
-    "removed": [
-     "411-5",
-     "411-15"
-    ]
+    "added": [],
+    "changed": [],
+    "removed": []
    },
    "snapshot": "731 acts in force (www.gesetzessammlung.sg.ch)",
    "source": "lexwork-st-gallen",
-   "started": "2027-01-02T16:45:47Z",
+   "started": "2027-01-02T16:59:32Z",
    "unexplained": 0,
    "verify": null
   }

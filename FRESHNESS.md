@@ -8,8 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### St Gallen: Systematische Sammlung (www.gesetzessammlung.sg.ch) · `switzerland/st-gallen/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 16:51 UTC**.
-- Vorschriften hier: 733; aktuell gegenüber der Quelle: 698; an der Quelle geändert seit der Fassung hier: 33; nicht mehr an der Quelle: 2.
-- Nicht veröffentlicht: 35 (von einer Prüfung zurückgehalten: 35); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 17:03 UTC**.
+- Vorschriften hier: 733; aktuell gegenüber der Quelle: 681; an der Quelle geändert seit der Fassung hier: 50; nicht mehr an der Quelle: 2.
+- Nicht veröffentlicht: 52 (von einer Prüfung zurückgehalten: 52); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
