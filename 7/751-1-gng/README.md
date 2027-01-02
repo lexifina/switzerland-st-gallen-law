@@ -1,6 +1,6 @@
 # Gesetz über die Gewässernutzung
 
-GNG · 2 versions, from 2009-05-17 (latest in force: 2021-07-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/751.1>
+GNG · 3 versions, from 2009-05-17 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/751.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -44,7 +44,7 @@ GNG · 2 versions, from 2009-05-17 (latest in force: 2021-07-01) · <https://www
 | Art. 38 | [art-038.md](art-038.md) | 0 |  |
 | Art. 39 | [art-039.md](art-039.md) | 0 |  |
 | Art. 39bis | [art-039bis.md](art-039bis.md) | 0 |  |
-| Art. 40 | [art-040.md](art-040.md) | 0 |  |
+| Art. 40 | [art-040.md](art-040.md) | 1 | 2027-01-01 |
 | Art. 41 | [art-041.md](art-041.md) | 0 |  |
 | Art. 41bis | [art-041bis.md](art-041bis.md) | 0 |  |
 | Art. 41quater | [art-041quater.md](art-041quater.md) | 0 |  |

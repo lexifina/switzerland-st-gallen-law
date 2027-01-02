@@ -1,6 +1,6 @@
 # Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-EG-ZGB · 7 versions, from 2013-01-01 (latest in force: 2019-04-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/911.1>
+EG-ZGB · 8 versions, from 2013-01-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/911.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -213,7 +213,7 @@ EG-ZGB · 7 versions, from 2013-01-01 (latest in force: 2019-04-01) · <https://
 | Art. 164 | [art-164.md](art-164.md) | 0 |  |
 | Art. 165 | [art-165.md](art-165.md) | 0 |  |
 | Art. 166 | [art-166.md](art-166.md) | 0 |  |
-| Art. 167 | [art-167.md](art-167.md) | 1 | 2017-10-01 |
+| Art. 167 | [art-167.md](art-167.md) | 2 | 2027-01-01 |
 | Art. 168 | [art-168.md](art-168.md) | 0 |  |
 | Art. 169 | [art-169.md](art-169.md) | 0 |  |
 | Art. 170 | [art-170.md](art-170.md) | 0 |  |

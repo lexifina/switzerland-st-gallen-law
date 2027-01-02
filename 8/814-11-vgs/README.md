@@ -1,6 +1,6 @@
 # Verordnung über die Durchführung der Grundstückschätzung
 
-VGS · 4 versions, from 2001-01-01 (latest in force: 2017-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/814.11>
+VGS · 4 versions, from 2001-01-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/814.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -13,6 +13,13 @@ VGS · 4 versions, from 2001-01-01 (latest in force: 2017-01-01) · <https://www
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
 | Art. 8 | [art-008.md](art-008.md) | 2 | 2027-01-01 |
 | Art. 9 | [art-009.md](art-009.md) | 1 | 2027-01-01 |
+| Art. 9bis | [art-009bis.md](art-009bis.md) | 1 | 2027-01-01 |
+| Art. 9octies | [art-009octies.md](art-009octies.md) | 1 | 2027-01-01 |
+| Art. 9quater | [art-009quater.md](art-009quater.md) | 1 | 2027-01-01 |
+| Art. 9quinquies | [art-009quinquies.md](art-009quinquies.md) | 1 | 2027-01-01 |
+| Art. 9septies | [art-009septies.md](art-009septies.md) | 1 | 2027-01-01 |
+| Art. 9sexies | [art-009sexies.md](art-009sexies.md) | 1 | 2027-01-01 |
+| Art. 9ter | [art-009ter.md](art-009ter.md) | 1 | 2027-01-01 |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 12 | [art-012.md](art-012.md) | 0 |  |

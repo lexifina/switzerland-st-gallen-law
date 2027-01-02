@@ -1,6 +1,6 @@
 # Verordnung über die Einschränkung der Kostenübernahme des Kantons bei bestimmten elektiven Eingriffen
 
-sGS 331.112 · 2 versions, from 2022-04-01 (latest in force: 2022-04-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/331.112>
+sGS 331.112 · 2 versions, from 2022-04-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/331.112>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

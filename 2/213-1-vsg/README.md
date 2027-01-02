@@ -1,6 +1,6 @@
 # Volksschulgesetz
 
-VSG · 17 versions, from 2012-11-27 (latest in force: 2024-09-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/213.1>
+VSG · 18 versions, from 2012-11-27 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/213.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -91,7 +91,7 @@ VSG · 17 versions, from 2012-11-27 (latest in force: 2024-09-01) · <https://ww
 | Art. 60 | [art-060.md](art-060.md) | 2 | 2020-06-01 |
 | Art. 61 | [art-061.md](art-061.md) | 3 | 2021-08-01 |
 | Art. 62 | [art-062.md](art-062.md) | 1 | 2015-08-01 |
-| Art. 62bis | [art-062bis.md](art-062bis.md) | 1 | 2020-06-01 |
+| Art. 62bis | [art-062bis.md](art-062bis.md) | 2 | 2027-01-01 |
 | Art. 63 | [art-063.md](art-063.md) | 1 | 2020-06-01 |
 | Art. 64 | [art-064.md](art-064.md) | 2 | 2020-06-01 |
 | Art. 65 | [art-065.md](art-065.md) | 0 |  |
@@ -119,7 +119,7 @@ VSG · 17 versions, from 2012-11-27 (latest in force: 2024-09-01) · <https://ww
 | Art. 78quinquies | [art-078quinquies.md](art-078quinquies.md) | 2 | 2020-06-01 |
 | Art. 78sexies | [art-078sexies.md](art-078sexies.md) | 2 | 2020-06-01 |
 | Art. 78ter | [art-078ter.md](art-078ter.md) | 2 | 2020-06-01 |
-| Art. 79 | [art-079.md](art-079.md) | 2 | 2021-08-01 |
+| Art. 79 | [art-079.md](art-079.md) | 3 | 2027-01-01 |
 | Art. 80 | [art-080.md](art-080.md) | 1 | 2020-06-01 |
 | Art. 81 | [art-081.md](art-081.md) | 0 |  |
 | Art. 82 | [art-082.md](art-082.md) | 0 |  |

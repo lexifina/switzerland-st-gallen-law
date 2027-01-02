@@ -1,6 +1,6 @@
 # Gesetz über den öffentlichen Verkehr
 
-GöV · 3 versions, from 2010-08-03 (latest in force: 2016-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/710.5>
+GöV · 4 versions, from 2010-08-03 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/710.5>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -35,7 +35,7 @@ GöV · 3 versions, from 2010-08-03 (latest in force: 2016-01-01) · <https://ww
 | Art. 29 | [art-029.md](art-029.md) | 1 | 2016-01-01 |
 | Art. 30 | [art-030.md](art-030.md) | 1 | 2016-01-01 |
 | Art. 31 | [art-031.md](art-031.md) | 1 | 2016-01-01 |
-| Art. 32 | [art-032.md](art-032.md) | 1 | 2016-01-01 |
+| Art. 32 | [art-032.md](art-032.md) | 2 | 2027-01-01 |
 | Art. 33 | [art-033.md](art-033.md) | 1 | 2016-01-01 |
 | Art. 34 | [art-034.md](art-034.md) | 1 | 2016-01-01 |
 | Art. 35 | [art-035.md](art-035.md) | 1 | 2016-01-01 |
